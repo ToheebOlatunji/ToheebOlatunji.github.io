@@ -85,6 +85,15 @@ figcaption{font-size:15px;color:var(--muted);padding:10px 4px 2px}
 .filters button{font:600 14px var(--body);padding:8px 14px;border-radius:5px;border:1px solid var(--line);background:#fff;color:var(--head);cursor:pointer}
 .filters button[aria-pressed="true"]{background:var(--side);border-color:var(--side);color:#fff}
 [data-k][hidden]{display:none}
+.rgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 44px;margin:6px 0 10px}
+.rcard{border-top:1px solid var(--line);padding-top:18px}
+.rcard.wide{grid-column:1/-1}
+.rcard .eb{font-size:13px;letter-spacing:.03em;color:var(--accent);font-weight:600;margin:0 0 8px}
+.rcard h3{font:400 25px/1.25 var(--display);margin:0 0 10px}
+.rcard .sup{font-size:15px;color:var(--muted);margin:0 0 12px}
+.rcard .links{font-size:15px;font-weight:600;margin-top:12px}
+.rcard ul{margin:0 0 12px;padding-left:20px}
+.rcard li{margin:4px 0}
 .topbar{display:none}
 @media (max-width:860px){
   .shell{grid-template-columns:minmax(0,1fr)}
@@ -95,7 +104,8 @@ figcaption{font-size:15px;color:var(--muted);padding:10px 4px 2px}
   .side nav a[aria-current="page"]{border-bottom-color:var(--side-accent)}
   .side .small{display:none}
   .brand p{display:none}
-  .hero,.two{grid-template-columns:minmax(0,1fr)}
+  .hero,.two,.rgrid{grid-template-columns:minmax(0,1fr)}
+  .rcard.wide{grid-column:auto}
   .hero img{max-width:260px;order:-1}
   .entry{grid-template-columns:minmax(0,1fr);gap:2px}
   .contact{grid-template-columns:minmax(0,1fr)}
@@ -220,15 +230,45 @@ figcaption{font-size:15px;color:var(--muted);padding:10px 4px 2px}
 <section class="page" id="research" aria-labelledby="t-research">
   <h2 id="t-research">Research</h2><div class="rule"></div>
   <p class="lead">My research is in mathematics teacher education, with a focus on responsive teaching and on how artificial intelligence can support, and not replace, teacher judgment.</p>
-  <p><b>Interests:</b> mathematics teacher education; generative AI in mathematics education; AI-simulated teaching and learning environments; practice-based teacher education; responsive mathematics teaching; student mathematical thinking and reasoning.</p>
-  <h3>Current projects</h3>
-  <div class="entry"><div class="date">Jul – Sep 2026</div><div><h4>AI-supported approximations of practice in mathematics teacher education</h4><div>Doctoral research project</div>
-    <p style="margin-top:8px">Preservice teachers often know about teaching without having practiced answering a student in the moment. I am studying how conversations with AI-simulated students can let them practice eliciting, interpreting and responding to student thinking under lower pressure. I am also conducting a systematic review of AI-supported simulations, virtual students and practice-based approaches.</p></div></div>
-  <div class="entry"><div class="date">Spring 2026 – present</div><div><h4>DYME-A: Designing an Equitable Approach to Multiplicative Reasoning through Dynamic Measurement for Area</h4><div>Research Assistant, Montclair State University<br>NSF-funded project. Supervisor: Nicole Panorkou</div>
-    <ul><li>Designed and refined tasks on quantitative and multiplicative reasoning in Desmos and Amplify Classroom.</li><li>Coded student transcripts, inductively and deductively, to find patterns in multiplicative reasoning.</li><li>Applied quantitative and covariational reasoning frameworks to describe levels and forms of student reasoning.</li><li>Used embodied cognition, sensemaking and distributed cognition to analyze gestures, representations and tool use.</li></ul></div></div>
-  <div class="entry"><div class="date">Mar 2026 – present</div><div><h4>AI-generated feedback and conceptual understanding in undergraduate calculus</h4><div>Independent mixed-methods study</div>
-    <p style="margin-top:8px">I am designing pre- and post-assessments, AI-supported problem-solving activities and reflection tasks to see how undergraduate students read and use AI-generated feedback, with thematic analysis of student–AI interactions alongside a comparison of assessment results.</p></div></div>
-  <p><b>Manuscript in preparation:</b> <i>AI-supported simulations in the development of formative assessment practices of preservice teachers in dynamic area measurement and multiplicative reasoning.</i> See <a href="#publications">Publications and talks</a>.</p>
+  <div class="rgrid">
+    <article class="rcard">
+      <p class="eb">Doctoral research · 2026–present</p>
+      <h3>AI-supported approximations of practice in mathematics teacher education</h3>
+      <p class="sup"><b>Supervisor:</b> Dr. Joe DiNapoli, Montclair State University</p>
+      <p>Preservice teachers often know about teaching without having practiced answering a student in the moment. I am studying how conversations with AI-simulated students can let them practice eliciting, interpreting and responding to student thinking under lower pressure. I am also conducting a systematic review of AI-supported simulations, virtual students and practice-based approaches.</p>
+      <p class="links"><a href="#learning">See the AI Teaching Rehearsal Studio →</a><br><a href="#publications">Manuscript in preparation →</a></p>
+    </article>
+    <article class="rcard">
+      <p class="eb">Research assistantship · 2026–present</p>
+      <h3>DYME-A: dynamic measurement for area</h3>
+      <p class="sup"><b>Supervisor:</b> Nicole Panorkou, Montclair State University. NSF-funded project.</p>
+      <p>DYME-A designs an equitable approach to multiplicative reasoning through dynamic measurement for area. I help design and refine the tasks and analyze how students reason.</p>
+      <ul>
+        <li>Designed and refined tasks on quantitative and multiplicative reasoning in Desmos and Amplify Classroom.</li>
+        <li>Coded student transcripts, inductively and deductively, to find patterns in multiplicative reasoning.</li>
+        <li>Applied quantitative and covariational reasoning frameworks to describe levels and forms of student reasoning.</li>
+        <li>Used embodied cognition, sensemaking and distributed cognition to analyze gestures, representations and tool use.</li>
+      </ul>
+      <p class="links"><a href="#learning">See the DYME-A task design →</a></p>
+    </article>
+    <article class="rcard">
+      <p class="eb">Course research project</p>
+      <h3>Covariational reasoning about central angle and arc length</h3>
+      <p>A research design for Grade 7 students. In a Formula 1 scenario, students drag a car around a circular track, compare the angle it sweeps with the distance it travels, and build graphs that drive the car. The study asks what forms of covariational reasoning students show, and how the task helps them see angle measure and arc length as two quantities that change together. It uses the Thompson and Carlson (2017) framework.</p>
+      <p>The project grew out of a silence I noticed when my Grade 8 students could use the arc-length formula but could not say what happens to the arc when the angle is halved.</p>
+      <p class="links"><a href="https://tinyurl.com/Amplify-Desmos-car-task">Open the Desmos task →</a><br><a href="#learning">See the related learning designs →</a></p>
+    </article>
+    <article class="rcard">
+      <p class="eb">Independent research project · 2026–present</p>
+      <h3>AI-generated feedback and conceptual understanding in undergraduate calculus</h3>
+      <p>A mixed-methods study. I am designing pre- and post-assessments, AI-supported problem-solving activities and reflection tasks to see how undergraduate students read and use AI-generated feedback, with thematic analysis of student–AI interactions alongside a comparison of assessment results.</p>
+    </article>
+    <article class="rcard wide">
+      <p class="eb">Research interests</p>
+      <h3>Teacher education and AI</h3>
+      <p>Mathematics teacher education; generative AI in mathematics education; AI-simulated teaching and learning environments; practice-based teacher education; responsive mathematics teaching; student mathematical thinking and reasoning.</p>
+    </article>
+  </div>
   <h3>Computational and materials research (master's level)</h3>
   <p>During my master's programs in Italy and Poland I used mathematical modeling and simulation to study materials. This work is not about teaching, but it is the quantitative background behind my current research.</p>
   <div class="entry"><div class="date">Oct – Nov 2024</div><div><h4>Oscillation of the argon molecule, molecular dynamics</h4><div>Simulated a diatomic argon molecule with the Lennard-Jones potential in LAMMPS and found that oscillation frequency falls as energy rises, matching theory.</div></div></div>
