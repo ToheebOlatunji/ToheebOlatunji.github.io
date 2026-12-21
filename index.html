@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Toheeb Olatunji</title>
-<meta name="claude:search" content="Personal academic portfolio of Toheeb Olatunji, a mathematics education PhD student and experienced mathematics teacher. Pages cover teaching, research, projects, publications and CV. Sidebar layout in the style of an academic personal website.">
+<meta name="claude:search" content="Personal academic portfolio of Toheeb Olatunji, a mathematics education PhD student and experienced mathematics teacher. Pages cover teaching, research, publications, presentations, learning designs, a design portfolio, service and outreach, and CV. Sidebar layout in the style of an academic personal website.">
 <style>
 /* Layout idea: fixed left sidebar with page links, one page at a time in the main column, switched by #hash. */
 /* Brown and white only, taken from the author's earlier Wix site. No dark mode, so it looks the same on every device. */
@@ -62,8 +62,6 @@ p{margin:0 0 14px;max-width:68ch}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 16px}
 .stat b{display:block;font:600 30px/1.1 var(--display);color:var(--accent)}
 .stat span{font-size:15px;color:var(--muted)}
-.seeking{background:var(--accent-soft);border-left:4px solid var(--accent);padding:14px 18px;border-radius:0 6px 6px 0;margin:22px 0;max-width:68ch}
-.seeking p{margin:0}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:20px 22px}
 .card h4{font:600 20px/1.3 var(--display);color:var(--head);margin-bottom:6px}
@@ -81,6 +79,10 @@ figcaption{font-size:15px;color:var(--muted);padding:10px 4px 2px}
 .contact{display:grid;grid-template-columns:130px minmax(0,1fr);gap:8px 16px;margin:0}
 .contact dt{font-weight:700;color:var(--muted)}
 .contact dd{margin:0;overflow-wrap:anywhere}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+.filters button{font:600 15px var(--body);padding:8px 14px;border-radius:5px;border:1px solid var(--line);background:#fff;color:var(--head);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--side);border-color:var(--side);color:#fff}
+[data-k][hidden]{display:none}
 .topbar{display:none}
 @media (max-width:860px){
   .shell{grid-template-columns:minmax(0,1fr)}
@@ -110,12 +112,14 @@ figcaption{font-size:15px;color:var(--muted);padding:10px 4px 2px}
     <a href="#about">About</a>
     <div class="grp">Scholarship</div>
     <a href="#research">Research</a>
-    <a href="#publications">Publications &amp; talks</a>
+    <a href="#publications">Publications</a>
+    <a href="#presentations">Presentations</a>
     <div class="grp">Teaching &amp; making</div>
     <a href="#teaching">Teaching</a>
-    <a href="#projects">Projects</a>
-    <a href="#service">Service &amp; honors</a>
-    <div class="grp">Contact</div>
+    <a href="#learning">Learning designs</a>
+    <a href="#design">Design portfolio</a>
+    <div class="grp">Professional engagement</div>
+    <a href="#service">Service &amp; outreach</a>
     <a href="#cv">CV &amp; contact</a>
   </nav>
   <div class="small">PhD student, Mathematics Education<br>Montclair State University, New Jersey</div>
@@ -129,7 +133,6 @@ figcaption{font-size:15px;color:var(--muted);padding:10px 4px 2px}
       <div class="rule"></div>
       <p class="lead">I am a mathematics educator and doctoral student in Mathematics Education at Montclair State University. I have taught mathematics to students in Grades 8 to 12 and to undergraduates, and I have trained more than 200 mathematics teachers.</p>
       <p>My research asks how preservice teachers can practice listening to student thinking before they face a full classroom. I study this with AI-simulated students and with technology-enhanced tasks on multiplicative reasoning.</p>
-      <div class="seeking"><p><b>Looking for:</b> middle school and higher education mathematics teaching positions in the United States, including adjunct, instructor and teaching-focused roles.</p></div>
       <p><a class="btn" href="#cv">View CV and contact</a></p>
     </div>
     <img src="toheeb-formal.jpg" alt="Portrait of Toheeb Olatunji in a coral jacket and black shirt against a dark background" width="250" height="313">
@@ -144,7 +147,8 @@ figcaption{font-size:15px;color:var(--muted);padding:10px 4px 2px}
   <div class="cards">
     <div class="card"><span class="tag">Teaching</span><h4>How I teach</h4><p>My approach, the courses I have taught, and the tools I use.</p><a href="#teaching">Go to Teaching</a></div>
     <div class="card"><span class="tag">Research</span><h4>What I study</h4><p>AI-supported practice for preservice teachers and multiplicative reasoning.</p><a href="#research">Go to Research</a></div>
-    <div class="card"><span class="tag">Projects</span><h4>What I have built</h4><p>A practice studio for teachers, the MathsMadeEasy website, Desmos activities, interactive geometry notebooks, 3D-printed manipulatives and a course poster.</p><a href="#projects">Go to Projects</a></div>
+    <div class="card"><span class="tag">Learning designs</span><h4>What I have designed</h4><p>A practice studio for teachers, Desmos activities, the MathsMadeEasy website and interactive geometry notebooks.</p><a href="#learning">Go to Learning designs</a></div>
+    <div class="card"><span class="tag">Design portfolio</span><h4>What I have made</h4><p>3D-printed fraction and pattern-block manipulatives, and a course poster on writing technologies.</p><a href="#design">Go to Design portfolio</a></div>
   </div>
 </section>
 
@@ -172,6 +176,14 @@ figcaption{font-size:15px;color:var(--muted);padding:10px 4px 2px}
   <p>My master's studies, as a RealMaths Erasmus Mundus scholar, covered mathematical modeling, numerical simulation and data analysis, with applications to ceramic materials, energy storage and nanoscale systems. My doctoral work in mathematics education builds on that quantitative background.</p>
   <h3>Tools I work with</h3>
   <p><span class="pill">Desmos</span><span class="pill">GeoGebra</span><span class="pill">Amplify Classroom</span><span class="pill">R</span><span class="pill">Python</span><span class="pill">SPSS</span><span class="pill">SAS</span><span class="pill">MATLAB</span><span class="pill">LaTeX</span><span class="pill">NumPy</span><span class="pill">SciPy</span><span class="pill">Matplotlib</span><span class="pill">Natural language processing</span><span class="pill">Machine learning</span></p>
+  <h3>Training</h3>
+  <ul class="list">
+    <li>Responsible Conduct of Research (RCR) training, 2026</li>
+    <li>Data Analytics Bootcamp, Alex the Analyst (online course; certificate is self-verified), <a href="https://github.com/ToheebOlatunji/Data-Analytics-Bootcamp-Certification">repository</a></li>
+    <li>Python Basics, University of Michigan (Coursera), 2021</li>
+    <li>Statistics with SAS, SAS (Coursera), 2021</li>
+    <li>SQL for Data Science, University of California, Davis (Coursera), 2021</li>
+  </ul>
 </section>
 
 <section class="page" id="teaching" aria-labelledby="t-teaching">
@@ -193,7 +205,7 @@ figcaption{font-size:15px;color:var(--muted);padding:10px 4px 2px}
   <div class="entry"><div class="date">Oct 2018 –<br>Jan 2019</div><div><h4>Mathematics Teacher Intern, Federal Science and Technical College, Lagos</h4><div>Grade 9 mathematics</div>
     <ul><li>Taught and assessed Grade 9 students and integrated multimedia into lessons.</li><li>Prepared students for the Cowbell Mathematics Competition.</li></ul></div></div>
   <h3>Teaching with technology</h3>
-  <p>My poster for MATHS 744, Distance Education in Mathematics and Beyond (Fall 2026), traces how writing technologies shape teaching: pen and paper, the whiteboard, and the tablet and stylus I used to teach juniors in Italy from Poland. It appears on the <a href="#projects">Projects</a> page.</p>
+  <p>My poster for MATHS 744, Distance Education in Mathematics and Beyond (Fall 2026), traces how writing technologies shape teaching: pen and paper, the whiteboard, and the tablet and stylus I used to teach juniors in Italy from Poland. It appears in the <a href="#design">Design portfolio</a>.</p>
   <h3>Teaching credentials</h3>
   <ul class="list">
     <li><b>Registered Teacher</b>, Teachers Registration Council of Nigeria (TRCN), 2023 to present</li>
@@ -226,7 +238,7 @@ figcaption{font-size:15px;color:var(--muted);padding:10px 4px 2px}
 </section>
 
 <section class="page" id="publications" aria-labelledby="t-pub">
-  <h2 id="t-pub">Publications and talks</h2><div class="rule"></div>
+  <h2 id="t-pub">Publications</h2><div class="rule"></div>
   <h3 style="margin-top:0">Publications and scholarly writing</h3>
   <ul class="list">
     <li>Olatunji, T. A. (2025). <i>Interactive effects of study habits on mathematics achievement among secondary school students.</i> Manuscript under review. <a href="http://dx.doi.org/10.13140/RG.2.2.32121.74088">Preprint</a></li>
@@ -237,68 +249,83 @@ figcaption{font-size:15px;color:var(--muted);padding:10px 4px 2px}
   <ul class="list">
     <li>Olatunji, T. A. (in preparation). <i>AI-supported simulations in the development of formative assessment practices of preservice teachers in dynamic area measurement and multiplicative reasoning.</i></li>
   </ul>
-  <h3>Presentations</h3>
-  <ul class="list">
-    <li>Provost, A., Bonneau-Rodriguez, A., Frimpong, M., &amp; Olatunji, T. A. (2026). <i>Multiplicative reasoning through dynamic measurement.</i> Poster presentation, Student Research Symposium, Montclair State University, Montclair, NJ.</li>
-    <li>Olatunji, T. A. <i>Personalized feedback in intelligent tutoring systems to support conceptual understanding in undergraduate calculus.</i> Conference proposal submitted for consideration, 2027 AECT Online Conference, Association for Educational Communications and Technology.</li>
-  </ul>
-  <h3>Training</h3>
-  <ul class="list">
-    <li>Responsible Conduct of Research (RCR) training, 2026</li>
-    <li>Data Analytics Bootcamp, Alex the Analyst (online course; certificate is self-verified), <a href="https://github.com/ToheebOlatunji/Data-Analytics-Bootcamp-Certification">repository</a></li>
-    <li>Python Basics, University of Michigan (Coursera), 2021</li>
-    <li>Statistics with SAS, SAS (Coursera), 2021</li>
-    <li>SQL for Data Science, University of California, Davis (Coursera), 2021</li>
-  </ul>
 </section>
 
-<section class="page" id="projects" aria-labelledby="t-proj">
-  <h2 id="t-proj">Projects</h2><div class="rule"></div>
-  <p class="lead">Things I have designed to support teaching and teacher learning.</p>
+<section class="page" id="presentations" aria-labelledby="t-pres">
+  <h2 id="t-pres">Presentations</h2><div class="rule"></div>
+  <h3 style="margin-top:0">Posters and conference presentations</h3>
+  <div class="entry"><div class="date">2026</div><div><h4>Multiplicative reasoning through dynamic measurement</h4><div>Provost, A., Bonneau-Rodriguez, A., Frimpong, M., &amp; Olatunji, T. A.<br>Poster presentation, Student Research Symposium, Montclair State University, Montclair, NJ</div></div></div>
+  <div class="entry"><div class="date">2027<br>(proposed)</div><div><h4>Personalized feedback in intelligent tutoring systems to support conceptual understanding in undergraduate calculus</h4><div>Conference proposal submitted for consideration<br>2027 AECT Online Conference, Association for Educational Communications and Technology</div></div></div>
+  <h3>Course posters</h3>
+  <div class="entry"><div class="date">Fall 2026</div><div><h4>Writing and Television in Distance Education</h4><div>MATHS 744, Distance Education in Mathematics and Beyond, Montclair State University. <a href="#design">See the poster</a></div></div></div>
+</section>
+
+<section class="page" id="learning" aria-labelledby="t-learn">
+  <h2 id="t-learn">Learning designs</h2><div class="rule"></div>
+  <p class="lead">Digital tasks, notebooks and teacher tools I have designed or helped develop for mathematics teaching and teacher learning.</p>
+  <div class="filters" role="group" aria-label="Filter learning designs" data-scope="learning">
+    <button type="button" data-f="all" aria-pressed="true">All designs</button>
+    <button type="button" data-f="tasks" aria-pressed="false">Tasks and activities</button>
+    <button type="button" data-f="code" aria-pressed="false">Notebooks and code</button>
+    <button type="button" data-f="teacher" aria-pressed="false">Teacher education</button>
+  </div>
   <div class="cards">
-    <div class="card"><span class="tag">Teacher education tool</span><h4>AI Teaching Rehearsal Studio</h4>
+    <div class="card" data-k="teacher"><span class="tag">Teacher education tool</span><h4>AI Teaching Rehearsal Studio</h4>
       <p>A practice space where a teacher rehearses one teaching move in a live conversation with an AI-simulated student. The teacher can change the task and the way the student is thinking, and gets coaching after each question and reflective feedback at the end. There are no scores and no right answer to find. It grew out of my doctoral research on approximations of practice.</p>
       <span class="pill">Generative AI</span><span class="pill">Responsive teaching</span><span class="pill">Prototype</span></div>
-    <div class="card"><span class="tag">Research project</span><h4>DYME-A task design</h4>
+    <div class="card" data-k="tasks"><span class="tag">Research project</span><h4>DYME-A task design</h4>
       <p>Part of DYME, an NSF-funded project on designing an equitable approach to students' area models, supervised by Nicole Panorkou. Technology-enhanced tasks on multiplicative reasoning for area, built in Desmos and Amplify Classroom and revised using evidence from students' responses and difficulties.</p>
       <span class="pill">Desmos</span><span class="pill">Amplify</span><span class="pill">Task design</span></div>
-    <div class="card"><span class="tag">Project</span><h4>Middle schoolers' covariational reasoning about central angle and arc length</h4>
+    <div class="card" data-k="tasks"><span class="tag">Project</span><h4>Middle schoolers' covariational reasoning about central angle and arc length</h4>
       <p>A research design for Grade 7 students. In a Formula 1 scenario, students drag a car around a circular track, compare the angle it sweeps with the distance it travels, and build graphs that drive the car. The study asks what forms of covariational reasoning students show, and how the task helps them see angle measure and arc length as two quantities that change together. It uses the Thompson and Carlson (2017) framework and grew out of a silence I noticed when my Grade 8 students could use the arc-length formula but could not say what happens to the arc when the angle is halved.</p>
       <span class="pill">Covariational reasoning</span><span class="pill">Angle measure</span><span class="pill">Amplify Desmos</span><br>
       <a href="https://tinyurl.com/Amplify-Desmos-car-task">Open the Desmos task</a></div>
-    <div class="card"><span class="tag">Project</span><h4>Supporting Grade 8 understanding of fractions, ratios and percentages</h4>
+    <div class="card" data-k="tasks"><span class="tag">Project</span><h4>Supporting Grade 8 understanding of fractions, ratios and percentages</h4>
       <p>A distance-education project for a Grade 8 class at a school in Lagos. It targets the gap between knowing 3/4 as three parts of four and seeing it as a multiplicative comparison, the same as 3:4. The package for the class teacher has lesson notes and a teacher's guide, 3D-printed pattern blocks and fraction blocks, five short instructional videos with notes on how to use them, and a companion website.</p>
       <span class="pill">Multiplicative reasoning</span><span class="pill">3D-printed manipulatives</span><span class="pill">Distance education</span></div>
-    <div class="card"><span class="tag">Website for learners</span><h4>MathsMadeEasy</h4>
+    <div class="card" data-k="tasks"><span class="tag">Website for learners</span><h4>MathsMadeEasy</h4>
       <p>The companion website for the fractions, ratios and percentages project. It keeps the videos, tasks, readings and manipulatives in one place so teachers and students can revisit them. An Interactive Simulations page has seven tasks set in situations students know: sharing a pizza, mixing zobo, a penalty shootout, buying a data bundle, a market sale, a walk to school, and filling a fuel tank. Some are dynamic, so students change a quantity and watch the result change, and characters guide them through the situation.</p>
       <span class="pill">Interactive simulations</span><span class="pill">Real-life contexts</span></div>
-    <div class="card"><span class="tag">Desmos activity</span><h4>The Chase in the Garden</h4>
+    <div class="card" data-k="tasks"><span class="tag">Desmos activity</span><h4>The Chase in the Garden</h4>
       <p>An interactive Amplify Desmos activity for middle school. A dog on a rope chases a cat around a circular path, and students watch how the central angle and the arc length change together. The swept rope and a straightened distance strip help them see the two quantities as a pair of values that varies as the dog moves.</p>
       <span class="pill">Amplify Desmos</span><span class="pill">Covariational reasoning</span><span class="pill">Grades 6 to 8</span></div>
-    <div class="card"><span class="tag">Desmos activity</span><h4>One Lap to the Finish</h4>
+    <div class="card" data-k="tasks"><span class="tag">Desmos activity</span><h4>One Lap to the Finish</h4>
       <p>An interactive Amplify Desmos activity on angle measure, and the task behind my angle study. A racing-car animation on a circular track lets students investigate how the angle swept and the distance traveled change together.</p>
       <span class="pill">Amplify Desmos</span><span class="pill">Angle measure</span><span class="pill">Middle school</span><br>
       <a href="https://tinyurl.com/Amplify-Desmos-car-task">Open the task</a></div>
-    <div class="card"><span class="tag">Interactive notebook</span><h4>Geometry modules for solids</h4>
+    <div class="card" data-k="code"><span class="tag">Interactive notebook</span><h4>Geometry modules for solids</h4>
       <p>A Python notebook with interactive calculators for the volume of seven solids: cone, cube, cylinder, pyramid, rectangular prism, sphere and triangular prism. Sliders change the dimensions, the answer updates, and worked example problems are included. I built it so that students can see how volume responds when a dimension changes.</p>
       <span class="pill">Python</span><span class="pill">ipywidgets</span><span class="pill">Geometry</span><br>
       <a href="https://colab.research.google.com/github/ToheebOlatunji/Data-Analytics-Bootcamp-Certification/blob/main/GEOMETRY_INTERACTIVE_MODULES_FOR_SOLIDS.ipynb">Open in Colab</a></div>
-    <div class="card"><span class="tag">Mathematical modeling</span><h4>Mathematical models and plots</h4>
+    <div class="card" data-k="code"><span class="tag">Mathematical modeling</span><h4>Mathematical models and plots</h4>
       <p>A notebook of publication-style figures from my master's work: a bifurcation diagram, a phase portrait, a conductivity surface, an optimization landscape, a sensitivity analysis, and temporal evolution with uncertainty, with a differential-equation model of grain dynamics behind them.</p>
       <span class="pill">NumPy</span><span class="pill">SciPy</span><span class="pill">Matplotlib</span><br>
       <a href="https://colab.research.google.com/github/ToheebOlatunji/Data-Analytics-Bootcamp-Certification/blob/main/COMBINED_MATHEMATICAL_MODELS_PLOTS.ipynb">Open in Colab</a></div>
-    <div class="card"><span class="tag">Source code</span><h4>On GitHub</h4>
+    <div class="card" data-k="code"><span class="tag">Source code</span><h4>On GitHub</h4>
       <p>Both notebooks are in my public repository, together with my Data Analytics Bootcamp certificate.</p>
       <a href="https://github.com/ToheebOlatunji/Data-Analytics-Bootcamp-Certification">View the repository</a></div>
   </div>
-  <h3>Scene from "The Chase in the Garden"</h3>
-  <figure><img src="desmos-garden-chase.jpg" alt="A dog tied by a rope to a central post chases a cat around a circular brick path in a garden" width="1100" height="825" loading="lazy"><figcaption>Illustration used in the Desmos activity. The rope's sweep and the path's length are what students connect.</figcaption></figure>
-  <h3>Design and making of physical manipulatives</h3>
+  <h3 data-k="tasks">Scene from "The Chase in the Garden"</h3>
+  <figure data-k="tasks"><img src="desmos-garden-chase.jpg" alt="A dog tied by a rope to a central post chases a cat around a circular brick path in a garden" width="1100" height="825" loading="lazy"><figcaption>Illustration used in the Desmos activity. The rope's sweep and the path's length are what students connect.</figcaption></figure>
+</section>
+
+<section class="page" id="design" aria-labelledby="t-design">
+  <h2 id="t-design">Design portfolio</h2><div class="rule"></div>
+  <p class="lead">Physical learning materials I have prepared, printed and photographed, and a course poster on writing technologies in teaching.</p>
+  <div class="filters" role="group" aria-label="Filter design projects" data-scope="design">
+    <button type="button" data-f="all" aria-pressed="true">All projects</button>
+    <button type="button" data-f="make" aria-pressed="false">Making and 3D printing</button>
+    <button type="button" data-f="poster" aria-pressed="false">Poster</button>
+  </div>
+  <div data-k="make">
+  <h3 style="margin-top:0">Design and making of physical manipulatives</h3>
   <p>I use a Bambu Lab P1S printer workflow in Bambu Studio to prepare physical manipulatives for the classroom: pattern blocks (hexagon, trapezoid, rhombus, triangle and square) for fractions and geometry work, and a fraction cube labeled 1/3. The pattern-block shapes follow the open "Pattern Blocks - Math Education" model by Daniel on Printables; I prepared and sliced them for printing. Printed blocks let students build and compare fractions with their hands before moving to symbols.</p>
   <div class="cards">
     <figure><img src="3d-pattern-block-slicing.jpg" alt="Bambu Studio screen showing a yellow hexagon pattern block ready to slice, with PLA Basic filament and 0.20 mm layer height" width="1100" height="678" loading="lazy"><figcaption>Step 1, design and slicing: a hexagon pattern block prepared in Bambu Studio (PLA, 0.20 mm layers).</figcaption></figure>
     <figure><img src="3d-fraction-cube-slicer.jpg" alt="Orange cube labeled 1/3 on a Bambu Textured PEI build plate in the slicer" width="1100" height="652" loading="lazy"><figcaption>A cube labeled 1/3 on the build plate, for printing fraction models.</figcaption></figure>
   </div>
+  </div>
+  <div data-k="make">
   <h3>From the printer to the table</h3>
   <p>These are photographs of the printed sets. Pattern blocks come off the print bed in batches, and the fraction tiles are labeled and kept in printed trays so that a group can find, compare and combine unit fractions with their hands.</p>
   <div class="cards">
@@ -309,18 +336,21 @@ figcaption{font-size:15px;color:var(--muted);padding:10px 4px 2px}
     <figure><img src="3d-fraction-sets-in-trays.jpg" alt="Stacked printed trays of yellow and grey fraction tiles with labels such as 1/2, 1/3 and 1/5" width="600" height="800" loading="lazy"><figcaption>Complete sets of fraction tiles in their trays.</figcaption></figure>
     <figure><img src="3d-fraction-tiles-in-hand.jpg" alt="A hand arranging yellow fraction tiles labeled 1/2, 1/3 and 1/5 next to a tray" width="600" height="800" loading="lazy"><figcaption>Handling the tiles to compare unit fractions.</figcaption></figure>
   </div>
+  </div>
+  <div data-k="poster">
   <h3>Poster: Writing and Television in Distance Education</h3>
   <figure>
     <img src="poster-distance-education.jpg" alt="Research poster titled Writing and Television in Distance Education by Toheeb Olatunji, with sections on writing as a technology, personal artifacts showing paper, whiteboard and tablet, and television as a defining technology" width="1920" height="1320" loading="lazy">
     <figcaption>MATHS 744: Distance Education in Mathematics and Beyond, Montclair State University, Fall 2026. The poster uses my own notes, whiteboard teaching and tablet teaching as evidence of how writing technologies change teaching and learning.</figcaption>
   </figure>
+  </div>
 </section>
 
 <section class="page" id="service" aria-labelledby="t-svc">
-  <h2 id="t-svc">Service and honors</h2><div class="rule"></div>
+  <h2 id="t-svc">Service and outreach</h2><div class="rule"></div>
   <div class="two">
     <div>
-      <h3 style="margin-top:0">Awards and honors</h3>
+      <h3 style="margin-top:0">Honors and fellowships</h3>
       <div class="entry"><div class="date">2023 – 2025</div><div><h4>Erasmus+ Scholarship</h4><div>Double master's degree program in Italy and Poland</div></div></div>
       <div class="entry"><div class="date">2024/2025</div><div><h4>Best Graduating Student in RealMaths</h4><div>University of L'Aquila</div></div></div>
       <div class="entry"><div class="date">2022</div><div><h4>Best Teacher of the Academic Year</h4><div>Honeyland College</div></div></div>
@@ -329,7 +359,7 @@ figcaption{font-size:15px;color:var(--muted);padding:10px 4px 2px}
       <div class="entry"><div class="date">2015</div><div><h4>Overall Best Graduating Student</h4><div>Liberty Comprehensive College</div></div></div>
     </div>
     <div>
-      <h3 style="margin-top:0">Leadership and service</h3>
+      <h3 style="margin-top:0">Leadership, service and outreach</h3>
       <div class="entry"><div class="date">Aug 2026 – present</div><div><h4>Global Ambassador</h4><div>International Students Orientation, Montclair State University</div></div></div>
       <div class="entry"><div class="date">2021 – 2022</div><div><h4>General Secretary, Mathematics Club</h4><div>Honeyland College, Lagos</div></div></div>
       <div class="entry"><div class="date">2017 – 2018</div><div><h4>Course Representative</h4><div>Mathematics Education cohort, University of Lagos</div></div></div>
@@ -371,6 +401,14 @@ figcaption{font-size:15px;color:var(--muted);padding:10px 4px 2px}
     window.scrollTo(0,0);
   }
   window.addEventListener('hashchange',show);show();
+  [].forEach.call(document.querySelectorAll('.filters'),function(bar){
+    var scope=document.getElementById(bar.getAttribute('data-scope')),btns=[].slice.call(bar.querySelectorAll('button'));
+    btns.forEach(function(b){b.addEventListener('click',function(){
+      var f=b.getAttribute('data-f');
+      btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+      [].forEach.call(scope.querySelectorAll('[data-k]'),function(el){el.hidden=!(f==='all'||el.getAttribute('data-k')===f)});
+    })});
+  });
 })();
 </script>
 </body>
