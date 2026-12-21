@@ -7,17 +7,17 @@
 <meta name="claude:search" content="Personal academic portfolio of Toheeb Olatunji, a mathematics education PhD student and experienced mathematics teacher. Pages cover teaching, research, publications, presentations, learning designs, a design portfolio, service and outreach, and CV. Sidebar layout in the style of an academic personal website.">
 <style>
 /* Layout idea: fixed left sidebar with page links, one page at a time in the main column, switched by #hash. */
-/* Brown and white only, taken from the author's earlier Wix site. No dark mode, so it looks the same on every device. */
+/* Navy sidebar, off-white page, gold accent, Georgia headings over a system sans body. */
 :root{
-  --bg:#ffffff; --card:#fbf7f3; --ink:#21201e; --muted:#5f5750; --line:#e5d9cc;
-  --side:#472915; --side-ink:#f6eee6; --side-muted:#d3b99f; --side-accent:#e3b57e;
-  --accent:#8a4d1c; --accent-soft:#f5eadf; --link:#7a3f12; --head:#60371b;
-  --display:Arial,Helvetica,sans-serif; --body:Arial,Helvetica,sans-serif;
+  --bg:#faf9f6; --card:#ffffff; --ink:#243441; --muted:#55656f; --line:#e4e1d8;
+  --side:#142b40; --side-ink:#f5f3ee; --side-muted:#a9b8c6; --side-accent:#d9c28f;
+  --accent:#8a6a2f; --accent-soft:#f6ead2; --link:#142d43; --head:#142d43;
+  --display:Georgia,"Times New Roman",serif; --body:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
   color-scheme:light;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--body)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--body)}
 a{color:var(--link)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -25,26 +25,26 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
 </head>
 <body>
 <style>
-.shell{display:grid;grid-template-columns:270px minmax(0,1fr);min-height:100vh}
+.shell{display:grid;grid-template-columns:256px minmax(0,1fr);min-height:100vh}
 .side{background:var(--side);color:var(--side-ink);padding:28px 22px;position:sticky;top:0;align-self:start;height:100vh;overflow:auto;display:flex;flex-direction:column;gap:22px}
 .brand{display:flex;flex-direction:column;gap:6px}
-.mono{width:44px;height:44px;border:1.5px solid var(--side-muted);display:grid;place-items:center;font:600 18px var(--display);border-radius:4px}
-.brand h1{margin:6px 0 0;font:600 24px/1.2 var(--display)}
-.brand p{margin:0;color:var(--side-muted);font-size:15px;line-height:1.45}
+.mono{width:38px;height:38px;border:1px solid var(--side-accent);color:#e9d9ae;display:grid;place-items:center;font:600 15px var(--display);letter-spacing:.02em;border-radius:4px}
+.brand h1{margin:6px 0 0;font:400 25px/1.2 var(--display);color:#fff}
+.brand p{margin:0;color:#d6dde4;font-size:14px;line-height:1.55}
 .side nav{display:flex;flex-direction:column;gap:2px}
-.grp{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--side-muted);margin:14px 0 4px 10px}
-.side nav a{color:var(--side-ink);text-decoration:none;padding:7px 10px;border-radius:4px;border-left:3px solid transparent;font-size:16px}
+.grp{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--side-muted);margin:14px 0 4px 10px}
+.side nav a{color:var(--side-ink);text-decoration:none;padding:9px 11px;border-radius:3px;border-left:3px solid transparent;font-size:15px;font-weight:650}
 .side nav a:hover{background:rgba(255,255,255,.07)}
-.side nav a[aria-current="page"]{background:rgba(255,255,255,.1);border-left-color:var(--side-accent);font-weight:600}
+.side nav a[aria-current="page"]{background:rgba(255,255,255,.075);border-left-color:var(--side-accent);color:#fff}
 .side .small{margin-top:auto;font-size:14px;color:var(--side-muted)}
 .side .small a{color:var(--side-ink)}
 main{padding:44px clamp(20px,5vw,64px) 64px;max-width:1040px;width:100%}
 .page{display:block}
 .js .page{display:none}
 .js .page.on{display:block}
-h2{font:600 clamp(30px,4vw,40px)/1.15 var(--display);color:var(--head);margin:0 0 6px;text-wrap:balance}
+h2{font:400 clamp(32px,4vw,42px)/1.15 var(--display);color:var(--head);margin:0 0 6px;text-wrap:balance}
 h2+.rule{height:1px;background:var(--line);margin:14px 0 26px}
-h3{font:600 23px/1.25 var(--display);color:var(--head);margin:34px 0 12px;text-wrap:balance}
+h3{font:400 25px/1.25 var(--display);color:var(--head);margin:34px 0 12px;text-wrap:balance}
 h4{font:700 17px/1.35 var(--body);margin:0}
 p{margin:0 0 14px;max-width:68ch}
 .lead{font-size:18px;color:var(--ink)}
@@ -52,19 +52,21 @@ p{margin:0 0 14px;max-width:68ch}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:38px}
 .entry{display:grid;grid-template-columns:118px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
 .entry:first-of-type{border-top:0}
-.date{font-weight:700;color:var(--accent);font-size:15px;line-height:1.4}
+.date{font-weight:700;color:var(--accent);font-size:13px;letter-spacing:.02em;line-height:1.5}
 .entry h4+div{color:var(--muted);font-size:15.5px}
 .entry ul{margin:8px 0 0;padding-left:20px}
 .entry li{margin:3px 0}
+#t-home{font-size:clamp(40px,6vw,64px);line-height:1.05;margin-bottom:0}
+.eyebrow{font-size:13px;letter-spacing:.03em;color:var(--accent);font-weight:600;margin:0 0 8px}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:40px;align-items:start}
 .hero img{width:100%;height:auto;border-radius:6px;border:1px solid var(--line);display:block}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:30px 0 8px}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 16px}
-.stat b{display:block;font:600 30px/1.1 var(--display);color:var(--accent)}
+.stat b{display:block;font:400 32px/1.1 var(--display);color:var(--accent)}
 .stat span{font-size:15px;color:var(--muted)}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:20px 22px}
-.card h4{font:600 20px/1.3 var(--display);color:var(--head);margin-bottom:6px}
+.card h4{font:400 21px/1.3 var(--display);color:var(--head);margin-bottom:6px}
 .card .tag{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;display:block}
 .card p{font-size:16px;margin-bottom:10px}
 .pill{display:inline-block;font-size:14px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:2px 11px;margin:0 6px 6px 0}
@@ -74,13 +76,13 @@ figcaption{font-size:15px;color:var(--muted);padding:10px 4px 2px}
 .list{padding-left:0;list-style:none;margin:0}
 .list li{padding:12px 0;border-top:1px solid var(--line)}
 .list li:first-child{border-top:0}
-.btn{display:inline-block;background:var(--side);color:#fff;padding:10px 18px;border-radius:5px;text-decoration:none;font-weight:600}
+.btn{display:inline-block;background:var(--side);color:#fff;padding:11px 18px;border-radius:5px;text-decoration:none;font-weight:700;font-size:14px;border:1px solid var(--side)}
 .btn:hover{filter:brightness(1.15)}
 .contact{display:grid;grid-template-columns:130px minmax(0,1fr);gap:8px 16px;margin:0}
 .contact dt{font-weight:700;color:var(--muted)}
 .contact dd{margin:0;overflow-wrap:anywhere}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
-.filters button{font:600 15px var(--body);padding:8px 14px;border-radius:5px;border:1px solid var(--line);background:#fff;color:var(--head);cursor:pointer}
+.filters button{font:600 14px var(--body);padding:8px 14px;border-radius:5px;border:1px solid var(--line);background:#fff;color:var(--head);cursor:pointer}
 .filters button[aria-pressed="true"]{background:var(--side);border-color:var(--side);color:#fff}
 [data-k][hidden]{display:none}
 .topbar{display:none}
@@ -129,6 +131,7 @@ figcaption{font-size:15px;color:var(--muted);padding:10px 4px 2px}
 <section class="page on" id="home" aria-labelledby="t-home">
   <div class="hero">
     <div>
+      <p class="eyebrow">Mathematics education · Teaching &amp; research</p>
       <h2 id="t-home">Toheeb Olatunji</h2>
       <div class="rule"></div>
       <p class="lead">I am a mathematics educator and doctoral student in Mathematics Education at Montclair State University. I have taught mathematics to students in Grades 8 to 12 and to undergraduates, and I have trained more than 200 mathematics teachers.</p>
