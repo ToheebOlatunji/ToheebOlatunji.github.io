@@ -4,245 +4,95 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Toheeb Olatunji</title>
-<meta name="claude:search" content="Personal academic portfolio of Toheeb Olatunji, a mathematics education PhD student and experienced mathematics teacher. Pages cover teaching, research, publications, presentations, learning designs, a design portfolio, service and outreach, and CV. Sidebar layout in the style of an academic personal website.">
+<meta name="description" content="Toheeb Olatunji, mathematics education PhD student and teacher at Montclair State University: research, publications, teaching, learning designs, CV and service.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap">
 <style>
-/* Layout idea: fixed left sidebar with page links, one page at a time in the main column, switched by #hash. */
-/* Navy sidebar, off-white page, gold accent, Georgia headings over a system sans body. */
-:root{
-  --bg:#faf9f6; --card:#ffffff; --ink:#243441; --muted:#55656f; --line:#e4e1d8;
-  --side:#142b40; --side-ink:#f5f3ee; --side-muted:#a9b8c6; --side-accent:#d9c28f;
-  --accent:#8a6a2f; --accent-soft:#f6ead2; --link:#142d43; --head:#142d43;
-  --display:Georgia,"Times New Roman",serif; --body:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-  color-scheme:light;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--body)}
-a{color:var(--link)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+:root{--bg:#f8f5ee;--tint:#efe9db;--ink:#13263a;--body:#4c5a66;--line:#dcd4c2;--gold:#8a6420;--gold2:#e0bd72;--navy:#10263b;--serif:Georgia,"Times New Roman",serif;--sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+*{box-sizing:border-box}html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.65 var(--sans)}
+a{color:var(--ink);text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--ink);margin:0;text-wrap:balance}
+h1{font-size:clamp(42px,6.2vw,80px);line-height:1.02;letter-spacing:-.035em}h2{font-size:clamp(33px,4.4vw,56px);line-height:1.05;letter-spacing:-.03em}h3{font-size:clamp(22px,2.1vw,28px);line-height:1.22;letter-spacing:-.01em}
+h4{font:400 24px/1.25 var(--serif);color:var(--ink);margin:0 0 10px}
+p{margin:0 0 14px;max-width:66ch}img{max-width:100%;display:block}ul{padding-left:20px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:99}
+.wrap{max-width:1260px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+.eb,.tag{font:600 12.5px/1.4 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0 0 18px;display:block}
+.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:16px clamp(20px,4vw,48px)}
+.logo{width:46px;height:46px;border-radius:50%;background:var(--navy);color:var(--gold2);display:grid;place-items:center;text-decoration:none;font:400 18px var(--serif)}
+.top nav{display:flex;gap:24px}.top nav a{font-size:12.5px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;text-decoration:none;color:var(--body);padding:10px 0 8px;border-bottom:1px solid transparent;white-space:nowrap}
+.top nav a:hover{color:var(--ink)}.top nav a[aria-current]{color:var(--ink);font-weight:700;border-color:var(--ink)}
+.mb{display:none;font:600 14px var(--sans);background:none;border:1px solid var(--ink);color:var(--ink);padding:10px 16px}
+.js .page{display:none}.js .page.on{display:block}
+.split{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(24px,6vw,90px);align-items:end}
+.phead{padding:clamp(60px,9vw,120px) 0 clamp(48px,6vw,84px)}.aside p{font-size:18px}.shead{margin-bottom:clamp(30px,4vw,52px)}
+.btn{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:15px 26px;margin-top:8px}.btn:hover{background:#1d3d5b}
+.btn.gold{background:var(--gold2);color:var(--navy)}.btn.gold:hover{background:#efd08e}
+.tl{font-weight:600}
+.band{padding:clamp(60px,8vw,108px) 0}.line{border-top:1px solid var(--line)}.tint{background:var(--tint)}
+.dark{background:var(--navy);color:#cdd6de}.dark h2,.dark h3,.dark a:not(.btn){color:#fff}.dark .eb,.dark .lab,.dark .sub{color:var(--gold2)}.dark .row,.dark .lines li{border-color:#33495d}
+.row{display:grid;grid-template-columns:132px minmax(0,1fr);gap:28px;padding:30px 0;border-top:1px solid var(--line)}.row:last-of-type{border-bottom:1px solid var(--line)}.dark .row:last-of-type{border-color:#33495d}
+.tint .row,.tint .lines li{border-color:#d3c9b2}
+.lab{font:400 20px/1.35 var(--serif);color:var(--gold)}.row h3{margin-bottom:6px}.row p{margin:8px 0 0}.row ul{margin:12px 0 0}.row li{margin:4px 0}
+.sub{font-size:14.5px!important;color:var(--gold)}.row p.sub{margin:0 0 4px}.art .sup{font-size:15.5px}.links{font-weight:600}.pub p{font-size:18px;color:var(--ink)}.pub.row p{margin:0}.dark .row p:not(.sub){color:#cdd6de}
+.edu{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}.panel{background:var(--tint);padding:34px 32px}.panel hr{border:0;border-top:1px solid #d3c9b2;margin:26px 0}.panel h3{margin-bottom:4px}
+.ngrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid #cfc4ab;border-width:1px 0 0 1px}.ngrid>div{padding:28px 30px 26px;border:1px solid #cfc4ab;border-width:0 1px 1px 0}.ngrid h3{margin:24px 0 12px}.ngrid p{margin:0;font-size:16px}
+.three .ngrid{grid-template-columns:repeat(3,minmax(0,1fr))}.num{font-size:13px;color:var(--gold);letter-spacing:.06em}
+.lines{list-style:none;padding:0;margin:0}.lines li{padding:14px 0;border-top:1px solid var(--line)}.lines li:last-child{border-bottom:1px solid var(--line)}.dark .lines li:last-child{border-color:#33495d}.lines b{display:block;font-weight:600;color:#fff}.lines span{font-size:15px}
+.lines.two{display:grid;grid-template-columns:1fr 1fr;column-gap:60px;font-size:19px;color:var(--ink)}.lines.two li:nth-last-child(2){border-bottom:1px solid #d3c9b2}
+.pair{display:grid;grid-template-columns:1fr 1fr;border:1px solid #33495d}.pair>div{padding:34px 32px}.pair>div+div{border-left:1px solid #33495d}.pair h3{margin-bottom:22px}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,90px)}.big{font:400 clamp(21px,2vw,26px)/1.45 var(--serif);color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #cfc4ab;margin-top:56px}.stats div{padding:24px 24px 0 0}.stats b{display:block;font:400 46px/1.1 var(--serif);color:var(--ink);margin-bottom:6px}.stats span{font-size:15px;display:block;line-height:1.5}
+.hero{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(0,1fr);min-height:min(760px,calc(100vh - 79px))}
+.hl{background:linear-gradient(90deg,rgba(10,26,41,.94),rgba(10,26,41,.8) 55%,rgba(10,26,41,.42)),url(3d-fraction-sets-in-trays.jpg) center/cover;display:flex;align-items:center;padding:clamp(48px,6vw,88px)}
+.hl .eb{color:var(--gold2)}.hl h1{color:#fff;font-size:clamp(42px,5.4vw,74px)}.hl em{display:block;color:var(--gold2)}.hp{color:#e8edf1;font-size:18px;max-width:52ch;margin:28px 0}.hb{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;margin:0}.hb .btn{margin:0}.hb .tl{color:#fff}
+.hr{padding:48px clamp(24px,3.4vw,52px);display:flex;flex-direction:column;justify-content:center}.hr img{width:220px;height:220px;border-radius:50%;object-fit:cover;object-position:50% 12%;border:5px solid #fff;box-shadow:0 10px 34px rgba(16,38,59,.16);margin:0 auto 36px}.hr h2{font-size:clamp(25px,2.3vw,32px);line-height:1.2;letter-spacing:-.015em;margin-bottom:22px}.hr .eb{margin-bottom:10px}
+.qwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:48px}.qwrap h2{font-size:clamp(32px,3.4vw,46px)}.qs{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-width:1px 0 1px 1px}.qs a{padding:24px 20px 28px;border-right:1px solid var(--line);text-decoration:none}.qs a:hover{background:var(--tint)}.qs h3{font-size:22px;margin:34px 0 14px}.qs p{font-size:15.5px;color:var(--body);margin:0}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-bottom:40px}.shots a{text-decoration:none}.shots img{width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:20px}.shots h3{margin-bottom:6px}.shots p{font-size:16px;color:#cdd6de}
+.filters{display:flex;flex-wrap:wrap;gap:10px 28px;margin-bottom:44px}.filters button{font:500 15px var(--sans);background:none;border:0;border-bottom:1px solid transparent;padding:9px 0;color:var(--body);cursor:pointer}.filters button[aria-pressed=true]{color:var(--ink);font-weight:700;border-color:var(--ink)}
+[data-k][hidden]{display:none}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,72px)}.cards>.card{border-top:1px solid var(--line);padding:30px 0 34px}.card ol{padding-left:20px}.card li{margin-bottom:8px}
+.pill{display:inline-block;border:1px solid var(--line);font-size:14px;padding:4px 12px;margin:0 8px 8px 0;color:var(--ink)}
+.cards>figure{margin:0 0 30px}figure{margin:28px 0}figure img{width:100%;height:auto}figcaption{font-size:15px;padding-top:12px}#design .cards{margin-top:28px;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 28px}#design [data-k]:first-of-type .cards{grid-template-columns:repeat(2,minmax(0,1fr))}#design .wrap>[data-k] h3,#learning .wrap>h3{font-size:clamp(28px,3vw,40px);margin:40px 0 16px}
+footer{background:var(--tint);padding:72px 0 40px}.foot{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}footer h2{font-size:32px;margin-bottom:14px}.foot a{display:block;text-decoration:none;padding:5px 0;width:max-content;max-width:100%}.foot a:hover{text-decoration:underline}.copy{border-top:1px solid #cfc4ab;margin:46px 0 0;padding-top:22px;font-size:14.5px;max-width:none}
+@media(max-width:1100px){.qwrap{grid-template-columns:1fr}.top nav{gap:17px}.top nav a{letter-spacing:.03em}}
+@media(max-width:940px){.mb{display:block}.top nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:10px clamp(20px,4vw,48px) 20px;flex-direction:column;gap:0}.top nav.open{display:flex}.top nav a{padding:13px 0;font-size:15px;border-bottom:1px solid var(--line)}
+.hero,.split,.edu,.cols2,.pair{grid-template-columns:minmax(0,1fr)}.split{align-items:start}.pair>div+div{border-left:0;border-top:1px solid #33495d}.qs,.stats{grid-template-columns:1fr 1fr}.qs a{border-bottom:1px solid var(--line)}.qs{border-bottom:0}.three .ngrid,.shots{grid-template-columns:1fr}}
+@media(max-width:640px){.row{grid-template-columns:1fr;gap:6px}.ngrid,.cards,#design .cards,#design [data-k]:first-of-type .cards,.lines.two,.foot,.qs{grid-template-columns:minmax(0,1fr)}.stats{gap:6px}.panel,.pair>div,.ngrid>div{padding:26px 22px}.lines.two li:nth-last-child(2){border-bottom:0}.hl{padding:56px 24px}}
+.cards{grid-auto-flow:dense}.cards>.card:has(ol){grid-column:1/-1}.card ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 40px;margin:18px 0}
+.row+p{margin-top:28px}.card p .tl,.card br+a{display:inline-block;margin-top:6px;font-weight:600}
+@media(max-width:940px){.card ol{grid-template-columns:minmax(0,1fr)}}
+
 </style>
 </head>
 <body>
-<style>
-.shell{display:grid;grid-template-columns:256px minmax(0,1fr);min-height:100vh}
-.side{background:var(--side);color:var(--side-ink);padding:28px 22px;position:sticky;top:0;align-self:start;height:100vh;overflow:auto;display:flex;flex-direction:column;gap:22px}
-.brand{display:flex;flex-direction:column;gap:6px}
-.mono{width:38px;height:38px;border:1px solid var(--side-accent);color:#e9d9ae;display:grid;place-items:center;font:600 15px var(--display);letter-spacing:.02em;border-radius:4px}
-.brand h1{margin:6px 0 0;font:400 25px/1.2 var(--display);color:#fff}
-.brand p{margin:0;color:#d6dde4;font-size:14px;line-height:1.55}
-.side nav{display:flex;flex-direction:column;gap:2px}
-.grp{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--side-muted);margin:14px 0 4px 10px}
-.side nav a{color:var(--side-ink);text-decoration:none;padding:9px 11px;border-radius:3px;border-left:3px solid transparent;font-size:15px;font-weight:650}
-.side nav a:hover{background:rgba(255,255,255,.07)}
-.side nav a[aria-current="page"]{background:rgba(255,255,255,.075);border-left-color:var(--side-accent);color:#fff}
-.side .small{margin-top:auto;font-size:14px;color:var(--side-muted)}
-.side .small a{color:var(--side-ink)}
-main{padding:44px clamp(20px,5vw,64px) 64px;max-width:1040px;width:100%}
-.page{display:block}
-.js .page{display:none}
-.js .page.on{display:block}
-h2{font:400 clamp(32px,4vw,42px)/1.15 var(--display);color:var(--head);margin:0 0 6px;text-wrap:balance}
-h2+.rule{height:1px;background:var(--line);margin:14px 0 26px}
-h3{font:400 25px/1.25 var(--display);color:var(--head);margin:34px 0 12px;text-wrap:balance}
-h4{font:700 17px/1.35 var(--body);margin:0}
-p{margin:0 0 14px;max-width:68ch}
-.lead{font-size:18px;color:var(--ink)}
-.muted{color:var(--muted)}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:38px}
-.entry{display:grid;grid-template-columns:118px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
-.entry:first-of-type{border-top:0}
-.date{font-weight:700;color:var(--accent);font-size:13px;letter-spacing:.02em;line-height:1.5}
-.entry h4+div{color:var(--muted);font-size:15.5px}
-.entry ul{margin:8px 0 0;padding-left:20px}
-.entry li{margin:3px 0}
-#t-home{font-size:clamp(40px,6vw,64px);line-height:1.05;margin-bottom:0}
-.eyebrow{font-size:13px;letter-spacing:.03em;color:var(--accent);font-weight:600;margin:0 0 8px}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:40px;align-items:start}
-.hero img{width:100%;height:auto;border-radius:6px;border:1px solid var(--line);display:block}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:30px 0 8px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 16px}
-.stat b{display:block;font:400 32px/1.1 var(--display);color:var(--accent)}
-.stat span{font-size:15px;color:var(--muted)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:20px 22px}
-.card h4{font:400 21px/1.3 var(--display);color:var(--head);margin-bottom:6px}
-.card .tag{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;display:block}
-.card p{font-size:16px;margin-bottom:10px}
-.pill{display:inline-block;font-size:14px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:2px 11px;margin:0 6px 6px 0}
-figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px}
-figure img{width:100%;height:auto;display:block;border-radius:3px}
-figcaption{font-size:15px;color:var(--muted);padding:10px 4px 2px}
-.list{padding-left:0;list-style:none;margin:0}
-.list li{padding:12px 0;border-top:1px solid var(--line)}
-.list li:first-child{border-top:0}
-.btn{display:inline-block;background:var(--side);color:#fff;padding:11px 18px;border-radius:5px;text-decoration:none;font-weight:700;font-size:14px;border:1px solid var(--side)}
-.btn:hover{filter:brightness(1.15)}
-.contact{display:grid;grid-template-columns:130px minmax(0,1fr);gap:8px 16px;margin:0}
-.contact dt{font-weight:700;color:var(--muted)}
-.contact dd{margin:0;overflow-wrap:anywhere}
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
-.filters button{font:600 14px var(--body);padding:8px 14px;border-radius:5px;border:1px solid var(--line);background:#fff;color:var(--head);cursor:pointer}
-.filters button[aria-pressed="true"]{background:var(--side);border-color:var(--side);color:#fff}
-[data-k][hidden]{display:none}
-.rgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 44px;margin:6px 0 10px}
-.rcard{border-top:1px solid var(--line);padding-top:18px}
-.rcard.wide{grid-column:1/-1}
-.rcard .eb{font-size:13px;letter-spacing:.03em;color:var(--accent);font-weight:600;margin:0 0 8px}
-.rcard h3{font:400 25px/1.25 var(--display);margin:0 0 10px}
-.rcard .sup{font-size:15px;color:var(--muted);margin:0 0 12px}
-.rcard .links{font-size:15px;font-weight:600;margin-top:12px}
-.card ol{margin:0 0 12px;padding-left:20px}
-.card li{font-size:16px;margin-bottom:8px}
-.card .links{font-size:15px;font-weight:600;margin:12px 0 0}
-.rcard ul{margin:0 0 12px;padding-left:20px}
-.rcard li{margin:4px 0}
-.topbar{display:none}
-@media (max-width:860px){
-  .shell{grid-template-columns:minmax(0,1fr)}
-  .side{position:static;height:auto;padding:18px 16px;gap:12px}
-  .side nav{flex-direction:row;flex-wrap:wrap;gap:4px}
-  .grp{display:none}
-  .side nav a{border-left:0;border-bottom:3px solid transparent;padding:6px 10px;font-size:15.5px}
-  .side nav a[aria-current="page"]{border-bottom-color:var(--side-accent)}
-  .side .small{display:none}
-  .brand p{display:none}
-  .hero,.two,.rgrid{grid-template-columns:minmax(0,1fr)}
-  .rcard.wide{grid-column:auto}
-  .hero img{max-width:260px;order:-1}
-  .entry{grid-template-columns:minmax(0,1fr);gap:2px}
-  .contact{grid-template-columns:minmax(0,1fr)}
-}
-</style>
-<div class="shell">
-<aside class="side">
-  <div class="brand">
-    <div class="mono" aria-hidden="true">TO</div>
-    <h1>Toheeb Olatunji</h1>
-    <p>Mathematics education<br>Teaching &amp; research<br>Montclair State University</p>
-  </div>
-  <nav aria-label="Pages">
-    <div class="grp">Profile</div>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <div class="grp">Scholarship</div>
-    <a href="#research">Research</a>
-    <a href="#publications">Publications</a>
-    <a href="#presentations">Presentations</a>
-    <div class="grp">Teaching &amp; making</div>
-    <a href="#teaching">Teaching</a>
-    <a href="#learning">Learning designs</a>
-    <a href="#design">Design portfolio</a>
-    <div class="grp">Professional engagement</div>
-    <a href="#service">Service &amp; outreach</a>
-    <a href="#cv">CV &amp; contact</a>
-  </nav>
-  <div class="small">PhD student, Mathematics Education<br>Montclair State University, New Jersey</div>
-</aside>
-<main>
-
-<section class="page on" id="home" aria-labelledby="t-home">
-  <div class="hero">
-    <div>
-      <p class="eyebrow">Mathematics education · Teaching &amp; research</p>
-      <h2 id="t-home">Toheeb Olatunji</h2>
-      <div class="rule"></div>
-      <p class="lead">I am a mathematics educator and doctoral student in Mathematics Education at Montclair State University. I have taught mathematics to students in Grades 8 to 12 and to undergraduates, and I have trained more than 200 mathematics teachers.</p>
-      <p>My research asks how preservice teachers can practice listening to student thinking before they face a full classroom. I study this with AI-simulated students and with technology-enhanced tasks on multiplicative reasoning.</p>
-      <p><a class="btn" href="#cv">View CV and contact</a></p>
-    </div>
-    <img src="toheeb-formal.jpg" alt="Portrait of Toheeb Olatunji in a coral jacket and black shirt against a dark background" width="250" height="313">
-  </div>
-  <div class="stats" aria-label="Highlights">
-    <div class="stat"><b>4</b><span>Degrees: B.Sc., two M.Sc. and a Ph.D. in progress</span></div>
-    <div class="stat"><b>200+</b><span>Teachers trained in professional development workshops</span></div>
-    <div class="stat"><b>2</b><span>Master's degrees, Italy and Poland, on an Erasmus+ scholarship</span></div>
-    <div class="stat"><b>2022</b><span>Best Teacher of the Academic Year, Honeyland College</span></div>
-  </div>
-  <h3>Explore the site</h3>
-  <div class="cards">
-    <div class="card"><span class="tag">Teaching</span><h4>Teaching approach and experience</h4><p>My approach, the courses I have taught, and the tools I use.</p><a href="#teaching">Go to Teaching</a></div>
-    <div class="card"><span class="tag">Research</span><h4>AI in mathematics teacher education</h4><p>AI-supported practice for preservice teachers and multiplicative reasoning.</p><a href="#research">Go to Research</a></div>
-    <div class="card"><span class="tag">Learning designs</span><h4>Digital tasks and teacher tools</h4><p>A practice studio for teachers, Desmos activities, the MathsMadeEasy website and interactive geometry notebooks.</p><a href="#learning">Go to Learning designs</a></div>
-    <div class="card"><span class="tag">Design portfolio</span><h4>Manipulatives and poster</h4><p>3D-printed fraction and pattern-block manipulatives, and a course poster on writing technologies.</p><a href="#design">Go to Design portfolio</a></div>
-  </div>
-</section>
-
-<section class="page" id="about" aria-labelledby="t-about">
-  <h2 id="t-about">About</h2><div class="rule"></div>
-  <p class="lead">I began as a mathematics education student at the University of Lagos, taught in Lagos for several years, and then studied applied and computational mathematics in Italy and Poland before starting my doctorate in the United States.</p>
-  <p>That path gave me two views of mathematics. In schools I saw how much depends on tasks, materials and the questions a teacher asks. In my master's programs I worked with mathematical modeling and computation. My doctoral work joins the two: I want teachers to have more chances to practice responding to student thinking, and I want the tools they practice with to keep the teacher and the student at the center.</p>
-  <div class="two">
-    <div>
-      <h3>Education</h3>
-      <div class="entry"><div class="date">2026 – present</div><div><h4>Ph.D., Mathematics Education</h4><div>Montclair State University, New Jersey</div></div></div>
-      <div class="entry"><div class="date">2024 – 2025</div><div><h4>M.Sc., Mathematics for Materials Design</h4><div>Gdansk University of Technology, Poland<br>Erasmus joint double master's program</div></div></div>
-      <div class="entry"><div class="date">2023 – 2024</div><div><h4>M.Sc., Mathematical Engineering and Modeling</h4><div>University of L'Aquila, Italy<br>Best Graduating Student in RealMaths, 2024/2025</div></div></div>
-      <div class="entry"><div class="date">2015 – 2020</div><div><h4>B.Sc., Mathematics Education</h4><div>University of Lagos, Nigeria<br>Top 5% of the graduating cohort</div></div></div>
-    </div>
-    <div>
-      <h3>Academic and professional experience</h3>
-      <div class="entry"><div class="date">2026 – present</div><div><h4>Research Assistant</h4><div>DYME-A project (NSF-funded), Montclair State University</div></div></div>
-      <div class="entry"><div class="date">2022 – 2023</div><div><h4>Education Officer</h4><div>Lagos State Teaching Service Commission</div></div></div>
-      <div class="entry"><div class="date">2021 – 2022</div><div><h4>Mathematics Tutor</h4><div>Honeyland College, Lagos</div></div></div>
-      <div class="entry"><div class="date">2020 – 2021</div><div><h4>Graduate Teaching Assistant</h4><div>Osun State University, Osogbo</div></div></div>
-      <div class="entry"><div class="date">2018 – 2019</div><div><h4>Mathematics Teacher Intern</h4><div>Federal Science and Technical College, Lagos</div></div></div>
-    </div>
-  </div>
-  <p>My master's studies, as a RealMaths Erasmus Mundus scholar, covered mathematical modeling, numerical simulation and data analysis, with applications to ceramic materials, energy storage and nanoscale systems. My doctoral work in mathematics education builds on that quantitative background.</p>
-  <h3>Tools I work with</h3>
-  <p><span class="pill">Desmos</span><span class="pill">GeoGebra</span><span class="pill">Amplify Classroom</span><span class="pill">R</span><span class="pill">Python</span><span class="pill">SPSS</span><span class="pill">SAS</span><span class="pill">MATLAB</span><span class="pill">LaTeX</span><span class="pill">NumPy</span><span class="pill">SciPy</span><span class="pill">Matplotlib</span><span class="pill">Natural language processing</span><span class="pill">Machine learning</span></p>
-  <h3>Training</h3>
-  <ul class="list">
-    <li>Responsible Conduct of Research (RCR) training, 2026</li>
-    <li>Data Analytics Bootcamp, Alex the Analyst (online course; certificate is self-verified), <a href="https://github.com/ToheebOlatunji/Data-Analytics-Bootcamp-Certification">repository</a></li>
-    <li>Python Basics, University of Michigan (Coursera), 2021</li>
-    <li>Statistics with SAS, SAS (Coursera), 2021</li>
-    <li>SQL for Data Science, University of California, Davis (Coursera), 2021</li>
-  </ul>
-</section>
-
-<section class="page" id="teaching" aria-labelledby="t-teaching">
-  <h2 id="t-teaching">Teaching</h2><div class="rule"></div>
-  <p class="lead">I have taught mathematics from Grade 8 through undergraduate algebra and calculus, in classrooms, remedial sessions and teacher workshops.</p>
-  <h3>Teaching approach</h3>
-  <div class="cards">
-    <div class="card"><h4>Start from student thinking</h4><p>I ask students to explain a solution before I explain mine. When an explanation does not land, I look for the way the student is seeing the problem and build from there. Tutoring classmates from Gambia, Morocco, Ghana, France and the Netherlands in Europe taught me how differently one problem can be read.</p></div>
-    <div class="card"><h4>Make ideas visible</h4><p>I use Desmos, GeoGebra and Amplify Classroom, and I write and sketch alongside students, so that reasoning can be seen, questioned and revised. I design tasks that let students change a quantity and watch what else changes.</p></div>
-    <div class="card"><h4>Support every learner</h4><p>As a first-generation student I know how much help depends on knowing where to ask. I run remedial sessions and study groups, and I check in with students who are falling behind early. As course representative, my remedial tutorials and feedback to lecturers coincided with our cohort's pass rate rising from 50% to 80%.</p></div>
-  </div>
-  <h3>Teaching experience</h3>
-  <div class="entry"><div class="date">Nov 2022 –<br>Sep 2023</div><div><h4>Education Officer, Lagos State Teaching Service Commission</h4><div>Junior and senior secondary mathematics</div>
-    <ul><li>Taught mathematics across junior and senior secondary levels.</li><li>Organized and facilitated professional development workshops for more than 200 teachers.</li><li>Monitored mathematics teaching and learning and identified areas for instructional improvement.</li><li>Analyzed educational outcome data and evaluated educational programs.</li></ul></div></div>
-  <div class="entry"><div class="date">Sep 2021 –<br>Nov 2022</div><div><h4>Mathematics Tutor, Honeyland College, Lagos</h4><div>Grade 8 and Grade 10 mathematics and further mathematics</div>
-    <ul><li>Designed lessons using digital and classroom-based resources.</li><li>Assessed learning and gave targeted support to struggling students.</li><li>Named Best Teacher of the Academic Year, 2022.</li></ul></div></div>
-  <div class="entry"><div class="date">Mar 2020 –<br>Feb 2021</div><div><h4>Graduate Teaching Assistant, Osun State University</h4><div>Undergraduate Algebra and Calculus</div>
-    <ul><li>Prepared lectures and instructional activities.</li><li>Created and graded assessments.</li><li>Organized remedial classes for students who needed extra support.</li></ul></div></div>
-  <div class="entry"><div class="date">Oct 2018 –<br>Jan 2019</div><div><h4>Mathematics Teacher Intern, Federal Science and Technical College, Lagos</h4><div>Grade 9 mathematics</div>
-    <ul><li>Taught and assessed Grade 9 students and integrated multimedia into lessons.</li><li>Prepared students for the Cowbell Mathematics Competition.</li></ul></div></div>
-  <h3>Teaching with technology</h3>
-  <p>My poster for MATHS 744, Distance Education in Mathematics and Beyond (Fall 2026), traces how writing technologies shape teaching: pen and paper, the whiteboard, and the tablet and stylus I used to teach juniors in Italy from Poland. It appears in the <a href="#design">Design portfolio</a>.</p>
-  <h3>Teaching credentials</h3>
-  <ul class="list">
-    <li><b>Registered Teacher</b>, Teachers Registration Council of Nigeria (TRCN), 2023 to present</li>
-    <li><b>Gemini Certified Educator</b>, Google for Education, 2026</li>
-    <li><b>AI Ethics Virtual Exchange</b>, Open Hands Initiative, New York, 2026</li>
-  </ul>
-</section>
-
-<section class="page" id="research" aria-labelledby="t-research">
-  <h2 id="t-research">Research</h2><div class="rule"></div>
-  <p class="lead">My research is in mathematics teacher education, with a focus on responsive teaching and on how artificial intelligence can support, and not replace, teacher judgment.</p>
-  <div class="rgrid">
-    <article class="rcard">
-      <p class="eb">Doctoral research · 2026–present</p>
+<a class="skip" href="#main" onclick="document.getElementById('main').scrollIntoView();return false">Skip to content</a>
+<header class="top"><a class="logo" href="#home" aria-label="Toheeb Olatunji, home">TO</a><button class="mb" type="button" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main"><a href="#home">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#learning">Learning designs</a><a href="#design">Portfolio</a><a href="#cv">CV &amp; Service</a><a href="#contact">Contact</a></nav></header>
+<main id="main">
+<div class="page on" id="home">
+<div class="hero"><div class="hl"><div><p class="eb">PhD student · Montclair State University</p><h1>Mathematics Education <em>Researcher &amp; Teacher</em></h1><p class="hp">I am a mathematics educator and doctoral student in Mathematics Education at Montclair State University. I have taught mathematics to students in Grades 8 to 12 and to undergraduates, and I have trained more than 200 mathematics teachers.</p><p class="hb"><a class="btn gold" href="#research">Explore my research</a><a class="tl" href="#cv">View CV</a></p></div></div>
+<div class="hr"><img src="toheeb-formal.jpg" alt="Portrait of Toheeb Olatunji in a coral jacket and black shirt against a dark background" width="250" height="250"><p class="eb">Research focus</p><h2>How preservice teachers learn to listen and respond to student thinking</h2><ul class="lines"><li>AI-simulated students for teaching practice</li><li>Responsive mathematics teaching</li><li>Multiplicative and covariational reasoning</li></ul></div></div>
+<section class="band"><div class="wrap qwrap"><div><p class="eb">What I study</p><h2>Questions that guide my work</h2></div><div class="qs">
+<a href="#research"><span class="num">01</span><h3>How do future teachers practice responding to students?</h3><p>Conversations with AI-simulated students as approximations of practice.</p></a>
+<a href="#research"><span class="num">02</span><h3>How do students reason about area?</h3><p>Multiplicative reasoning through dynamic measurement in the DYME-A project.</p></a>
+<a href="#research"><span class="num">03</span><h3>How do angle and arc length change together?</h3><p>Covariational reasoning in a Grade 7 racing-car task.</p></a>
+<a href="#research"><span class="num">04</span><h3>How do undergraduates use AI feedback?</h3><p>Conceptual understanding in undergraduate calculus.</p></a></div></div></section>
+<section class="band tint"><div class="wrap"><div class="split shead"><div><p class="eb">My path</p><h2>From Lagos to Italy, Poland and New Jersey</h2></div><div class="aside"><p>I want teachers to have more chances to practice responding to student thinking, with tools that keep the teacher and the student at the center.</p></div></div>
+<div class="cols2"><p class="big">I began as a mathematics education student at the University of Lagos, taught in Lagos for several years, and then studied applied and computational mathematics in Italy and Poland before starting my doctorate in the United States.</p><div><p>That path gave me two views of mathematics. In schools I saw how much depends on tasks, materials and the questions a teacher asks. In my master's programs, as a RealMaths Erasmus Mundus scholar, I worked with mathematical modeling, numerical simulation and data analysis. My doctoral work joins the two.</p><p><a class="tl" href="#cv">See my education and experience</a></p></div></div>
+<div class="stats"><div><b>4</b><span>Degrees: B.Sc., two M.Sc. and a Ph.D. in progress</span></div><div><b>200+</b><span>Teachers trained in professional development workshops</span></div><div><b>2</b><span>Master's degrees, Italy and Poland, on an Erasmus+ scholarship</span></div><div><b>2022</b><span>Best Teacher of the Academic Year, Honeyland College</span></div></div></div></section>
+<section class="band dark"><div class="wrap"><div class="split shead"><div><p class="eb">Selected work</p><h2>Tools and tasks I have made</h2></div><div class="aside"><p>Digital activities, teacher tools and printed manipulatives for mathematics classrooms.</p></div></div>
+<div class="shots"><a href="#learning"><img src="desmos-garden-chase.jpg" alt="A dog tied by a rope to a central post chases a cat around a circular brick path in a garden" loading="lazy"><h3>The Chase in the Garden</h3><p>An Amplify Desmos activity on central angle and arc length.</p></a><a href="#design"><img src="3d-fraction-tray-unit-fractions.jpg" alt="Printed trays holding yellow and black unit fraction tiles on a wooden table" loading="lazy"><h3>3D-printed fraction sets</h3><p>Tiles and pattern blocks that students can compare by hand.</p></a><a href="#design"><img src="poster-distance-education.jpg" alt="Research poster titled Writing and Television in Distance Education" loading="lazy"><h3>Writing technologies poster</h3><p>How paper, whiteboard and tablet shape teaching.</p></a></div>
+<p><a class="btn gold" href="https://olatra.vercel.app" target="_blank" rel="noopener">Open Olatra</a></p></div></section></div>
+<div class="page" id="research"><header class="phead "><div class="wrap split"><div><p class="eb">Research</p><h1>Learning to respond to student thinking</h1></div><div class="aside"><p>My research is in mathematics teacher education, with a focus on responsive teaching and on how artificial intelligence can support, and not replace, teacher judgment.</p><a class="btn" href="https://olatra.vercel.app" target="_blank" rel="noopener">Open Olatra</a></div></div></header>
+<section class="band line"><div class="wrap"><div class="split shead"><div><p class="eb">Current projects</p><h2>What I am working on</h2></div><div class="aside"></div></div><article class="row art"><div class="lab">01</div><div>
+      <p class="sub">Doctoral research · 2026–present</p>
       <h3>AI-supported approximations of practice in mathematics teacher education</h3>
       <p class="sup"><b>Supervisor:</b> Dr. Joe DiNapoli, Montclair State University</p>
       <p>Preservice teachers often know about teaching without having practiced answering a student in the moment. I am studying how conversations with AI-simulated students can let them practice eliciting, interpreting and responding to student thinking under lower pressure. I am also conducting a systematic review of AI-supported simulations, virtual students and practice-based approaches.</p>
       <p class="links"><a href="https://olatra.vercel.app" target="_blank" rel="noopener">Open Olatra →</a><br><a href="#learning">About the AI Teaching Rehearsal Studio →</a><br><a href="#publications">Manuscript in preparation →</a></p>
-    </article>
-    <article class="rcard">
-      <p class="eb">Research assistantship · 2026–present</p>
+    </div></article><article class="row art"><div class="lab">02</div><div>
+      <p class="sub">Research assistantship · 2026–present</p>
       <h3>DYME-A: dynamic measurement for area</h3>
       <p class="sup"><b>Supervisor:</b> Nicole Panorkou, Montclair State University. NSF-funded project.</p>
       <p>DYME-A designs an equitable approach to multiplicative reasoning through dynamic measurement for area. I help design and refine the tasks and analyze how students reason.</p>
@@ -253,62 +103,39 @@ figcaption{font-size:15px;color:var(--muted);padding:10px 4px 2px}
         <li>Used embodied cognition, sensemaking and distributed cognition to analyze gestures, representations and tool use.</li>
       </ul>
       <p class="links"><a href="#learning">See the DYME-A task design →</a></p>
-    </article>
-    <article class="rcard">
-      <p class="eb">Course research project</p>
+    </div></article><article class="row art"><div class="lab">03</div><div>
+      <p class="sub">Course research project</p>
       <h3>Covariational reasoning about central angle and arc length</h3>
       <p>A research design for Grade 7 students. In a Formula 1 scenario, students drag a car around a circular track, compare the angle it sweeps with the distance it travels, and build graphs that drive the car. The study asks what forms of covariational reasoning students show, and how the task helps them see angle measure and arc length as two quantities that change together. It uses the Thompson and Carlson (2017) framework.</p>
       <p>The project grew out of a silence I noticed when my Grade 8 students could use the arc-length formula but could not say what happens to the arc when the angle is halved.</p>
       <p class="links"><a href="https://tinyurl.com/Amplify-Desmos-car-task">Open the Desmos task →</a><br><a href="#learning">See the related learning designs →</a></p>
-    </article>
-    <article class="rcard">
-      <p class="eb">Independent research project · 2026–present</p>
+    </div></article><article class="row art"><div class="lab">04</div><div>
+      <p class="sub">Independent research project · 2026–present</p>
       <h3>AI-generated feedback and conceptual understanding in undergraduate calculus</h3>
       <p>A mixed-methods study. I am designing pre- and post-assessments, AI-supported problem-solving activities and reflection tasks to see how undergraduate students read and use AI-generated feedback, with thematic analysis of student–AI interactions alongside a comparison of assessment results.</p>
-    </article>
-    <article class="rcard wide">
-      <p class="eb">Research interests</p>
-      <h3>Teacher education and AI</h3>
-      <p>Mathematics teacher education; generative AI in mathematics education; AI-simulated teaching and learning environments; practice-based teacher education; responsive mathematics teaching; student mathematical thinking and reasoning.</p>
-    </article>
-  </div>
-  <h3>Computational and materials research (master's level)</h3>
-  <p>During my master's programs in Italy and Poland I used mathematical modeling and simulation to study materials. This work is not about teaching, but it is the quantitative background behind my current research.</p>
-  <div class="entry"><div class="date">Oct – Nov 2024</div><div><h4>Oscillation of the argon molecule, molecular dynamics</h4><div>Simulated a diatomic argon molecule with the Lennard-Jones potential in LAMMPS and found that oscillation frequency falls as energy rises, matching theory.</div></div></div>
-  <div class="entry"><div class="date">Nov – Dec 2024</div><div><h4>Specific heat capacity of an argon crystal</h4><div>Computed lattice constant and cutoff radius, then compared simulated heat capacity with the Dulong-Petit, Debye and Einstein models.</div></div></div>
-  <div class="entry"><div class="date">Dec 2024 – Jan 2025</div><div><h4>Bulk modulus of solid argon</h4><div>Fitted the Murnaghan and Birch-Murnaghan equations of state to pressure-volume data and analysed the error of each.</div></div></div>
-  <div class="entry"><div class="date">Dec 2024 – Feb 2025</div><div><h4>Spin states of cobalt(III) oxide, Co<sub>4</sub>O<sub>6</sub></h4><div>Compared total energies across spin multiplicities with Hartree-Fock methods (ROHF and UHF).</div></div></div>
-  <div class="entry"><div class="date">Nov 2024 – Feb 2025</div><div><h4>NiO nanoparticles by chemical precipitation</h4><div>Synthesised nanoparticles with and without a surfactant and characterised them by XRD, SEM and FTIR (particle sizes 7.7 to 15.0 nm with the surfactant).</div></div></div>
-  <h3>Earlier research</h3>
-  <div class="entry"><div class="date">2021</div><div><h4>Mathematics Education Researcher, Akinoso's STEM Research Lab</h4><div>Reviewed studies on mathematics teaching, teacher professional development, curriculum design, technology integration, study habits and STEM achievement.</div></div></div>
-</section>
-
-<section class="page" id="publications" aria-labelledby="t-pub">
-  <h2 id="t-pub">Publications</h2><div class="rule"></div>
-  <h3 style="margin-top:0">Publications and scholarly writing</h3>
-  <ul class="list">
-    <li>Olatunji, T. A. (2025). <i>Interactive effects of study habits on mathematics achievement among secondary school students.</i> Manuscript under review. <a href="http://dx.doi.org/10.13140/RG.2.2.32121.74088">Preprint</a></li>
-    <li>Olatunji, T. A. (2025). <i>Generative artificial intelligence (GenAI) as a tutor: Opportunities and pitfalls for secondary mathematics.</i> Medium. <a href="https://medium.com/@olatunjitoheeb18/generative-artificial-intelligence-genai-as-a-tutor-opportunities-and-pitfalls-for-secondary-debcf5098743">Read the article</a></li>
-    <li>Olatunji, T. A. (2022). Ways of achieving academic excellence as a student. Chapter contribution in the <i>18th Honeyland Graduation Yearbook</i>, Honeyland College, Lagos.</li>
-  </ul>
-  <h3>Manuscripts in preparation</h3>
-  <ul class="list">
-    <li>Olatunji, T. A. (in preparation). <i>AI-supported simulations in the development of formative assessment practices of preservice teachers in dynamic area measurement and multiplicative reasoning.</i></li>
-  </ul>
-</section>
-
-<section class="page" id="presentations" aria-labelledby="t-pres">
-  <h2 id="t-pres">Presentations</h2><div class="rule"></div>
-  <h3 style="margin-top:0">Posters and conference presentations</h3>
-  <div class="entry"><div class="date">2026</div><div><h4>Multiplicative reasoning through dynamic measurement</h4><div>Provost, A., Bonneau-Rodriguez, A., Frimpong, M., &amp; Olatunji, T. A.<br>Poster presentation, Student Research Symposium, Montclair State University, Montclair, NJ</div></div></div>
-  <div class="entry"><div class="date">2027<br>(proposed)</div><div><h4>Personalized feedback in intelligent tutoring systems to support conceptual understanding in undergraduate calculus</h4><div>Conference proposal submitted for consideration<br>2027 AECT Online Conference, Association for Educational Communications and Technology</div></div></div>
-  <h3>Course posters</h3>
-  <div class="entry"><div class="date">Fall 2026</div><div><h4>Writing and Television in Distance Education</h4><div>MATHS 744, Distance Education in Mathematics and Beyond, Montclair State University. <a href="#design">See the poster</a></div></div></div>
-</section>
-
-<section class="page" id="learning" aria-labelledby="t-learn">
-  <h2 id="t-learn">Learning designs</h2><div class="rule"></div>
-  <p class="lead">Digital tasks, notebooks and teacher tools I have designed or helped develop for mathematics teaching and teacher learning.</p>
+    </div></article></div></section>
+<section class="band tint"><div class="wrap"><div class="split shead"><div><p class="eb">Research interests</p><h2>Teacher education and AI</h2></div><div class="aside"></div></div><ul class="lines two"><li>Mathematics teacher education</li><li>Generative AI in mathematics education</li><li>AI-simulated teaching and learning environments</li><li>Practice-based teacher education</li><li>Responsive mathematics teaching</li><li>Student mathematical thinking and reasoning</li></ul></div></section>
+<section class="band dark"><div class="wrap"><div class="split shead"><div><p class="eb">Master's level</p><h2>Computational and materials research</h2></div><div class="aside"><p>During my master's programs in Italy and Poland I used mathematical modeling and simulation to study materials, with applications to ceramics, energy storage and nanoscale systems. It is the quantitative background behind my current research.</p></div></div><div class="row"><div class="lab">Oct – Nov 2024</div><div><h3>Oscillation of the argon molecule, molecular dynamics</h3><p>Simulated a diatomic argon molecule with the Lennard-Jones potential in LAMMPS and found that oscillation frequency falls as energy rises, matching theory.</p></div></div>
+  <div class="row"><div class="lab">Nov – Dec 2024</div><div><h3>Specific heat capacity of an argon crystal</h3><p>Computed lattice constant and cutoff radius, then compared simulated heat capacity with the Dulong-Petit, Debye and Einstein models.</p></div></div>
+  <div class="row"><div class="lab">Dec 2024 – Jan 2025</div><div><h3>Bulk modulus of solid argon</h3><p>Fitted the Murnaghan and Birch-Murnaghan equations of state to pressure-volume data and analysed the error of each.</p></div></div>
+  <div class="row"><div class="lab">Dec 2024 – Feb 2025</div><div><h3>Spin states of cobalt(III) oxide, Co<sub>4</sub>O<sub>6</sub></h3><p>Compared total energies across spin multiplicities with Hartree-Fock methods (ROHF and UHF).</p></div></div>
+  <div class="row"><div class="lab">Nov 2024 – Feb 2025</div><div><h3>NiO nanoparticles by chemical precipitation</h3><p>Synthesised nanoparticles with and without a surfactant and characterised them by XRD, SEM and FTIR (particle sizes 7.7 to 15.0 nm with the surfactant).</p></div></div>
+  </div></section>
+<section class="band"><div class="wrap"><div class="split shead"><div><p class="eb">Earlier research</p><h2>Where I started</h2></div><div class="aside"></div></div><div class="row"><div class="lab">2021</div><div><h3>Mathematics Education Researcher</h3><p class="sub">Akinoso's STEM Research Lab</p><p>Reviewed studies on mathematics teaching, teacher professional development, curriculum design, technology integration, study habits and STEM achievement.</p></div></div></div></section></div>
+<div class="page" id="publications"><header class="phead "><div class="wrap split"><div><p class="eb">Publications &amp; presentations</p><h1>Writing and speaking about mathematics teaching</h1></div><div class="aside"><p>Articles, manuscripts, posters and conference proposals.</p></div></div></header>
+<section class="band line"><div class="wrap"><div class="split shead"><div><p class="eb">Scholarly writing</p><h2>Publications and manuscripts</h2></div><div class="aside"></div></div><div class="row pub"><div class="lab">2025</div><div><p>Olatunji, T. A. (2025). <i>Interactive effects of study habits on mathematics achievement among secondary school students.</i> Manuscript under review. <a href="http://dx.doi.org/10.13140/RG.2.2.32121.74088">Preprint</a></p></div></div><div class="row pub"><div class="lab">2025</div><div><p>Olatunji, T. A. (2025). <i>Generative artificial intelligence (GenAI) as a tutor: Opportunities and pitfalls for secondary mathematics.</i> Medium. <a href="https://medium.com/@olatunjitoheeb18/generative-artificial-intelligence-genai-as-a-tutor-opportunities-and-pitfalls-for-secondary-debcf5098743">Read the article</a></p></div></div><div class="row pub"><div class="lab">2022</div><div><p>Olatunji, T. A. (2022). Ways of achieving academic excellence as a student. Chapter contribution in the <i>18th Honeyland Graduation Yearbook</i>, Honeyland College, Lagos.</p></div></div><div class="row pub"><div class="lab">In prep.</div><div><p>Olatunji, T. A. (in preparation). <i>AI-supported simulations in the development of formative assessment practices of preservice teachers in dynamic area measurement and multiplicative reasoning.</i></p></div></div></div></section>
+<section class="band tint"><div class="wrap"><div class="split shead"><div><p class="eb">Presentations</p><h2>Posters and conferences</h2></div><div class="aside"></div></div><div class="row"><div class="lab">2026</div><div><h3>Multiplicative reasoning through dynamic measurement</h3><p>Provost, A., Bonneau-Rodriguez, A., Frimpong, M., &amp; Olatunji, T. A.<br>Poster presentation, Student Research Symposium, Montclair State University, Montclair, NJ</p></div></div><div class="row"><div class="lab">2027<br>(proposed)</div><div><h3>Personalized feedback in intelligent tutoring systems to support conceptual understanding in undergraduate calculus</h3><p>Conference proposal submitted for consideration<br>2027 AECT Online Conference, Association for Educational Communications and Technology</p></div></div><div class="row"><div class="lab">Fall 2026</div><div><h3>Writing and Television in Distance Education</h3><p>MATHS 744, Distance Education in Mathematics and Beyond, Montclair State University. <a href="#design">See the poster</a></p></div></div></div></section></div>
+<div class="page" id="teaching"><header class="phead "><div class="wrap split"><div><p class="eb">Teaching</p><h1>Starting from how students think</h1></div><div class="aside"><p>I have taught mathematics from Grade 8 through undergraduate algebra and calculus, in classrooms, remedial sessions and teacher workshops.</p></div></div></header>
+<section class="band tint"><div class="wrap"><div class="split shead"><div><p class="eb">Teaching approach</p><h2>What guides my classroom</h2></div><div class="aside"></div></div><div class="three"><div class="ngrid"><div><span class="num">01</span><h3>Start from student thinking</h3><p>I ask students to explain a solution before I explain mine. When an explanation does not land, I look for the way the student is seeing the problem and build from there. Tutoring classmates from Gambia, Morocco, Ghana, France and the Netherlands in Europe taught me how differently one problem can be read.</p></div><div><span class="num">02</span><h3>Make ideas visible</h3><p>I use Desmos, GeoGebra and Amplify Classroom, and I write and sketch alongside students, so that reasoning can be seen, questioned and revised. I design tasks that let students change a quantity and watch what else changes.</p></div><div><span class="num">03</span><h3>Support every learner</h3><p>As a first-generation student I know how much help depends on knowing where to ask. I run remedial sessions and study groups, and I check in with students who are falling behind early. As course representative, my remedial tutorials and feedback to lecturers coincided with our cohort's pass rate rising from 50% to 80%.</p></div></div></div></div></section>
+<section class="band"><div class="wrap"><div class="split shead"><div><p class="eb">Experience</p><h2>Where I have taught</h2></div><div class="aside"></div></div>
+  <div class="row"><div class="lab">Nov 2022 –<br>Sep 2023</div><div><h3>Education Officer, Lagos State Teaching Service Commission</h3><p>Junior and senior secondary mathematics</p><ul><li>Taught mathematics across junior and senior secondary levels.</li><li>Organized and facilitated professional development workshops for more than 200 teachers.</li><li>Monitored mathematics teaching and learning and identified areas for instructional improvement.</li><li>Analyzed educational outcome data and evaluated educational programs.</li></ul></div></div>
+  <div class="row"><div class="lab">Sep 2021 –<br>Nov 2022</div><div><h3>Mathematics Tutor, Honeyland College, Lagos</h3><p>Grade 8 and Grade 10 mathematics and further mathematics</p><ul><li>Designed lessons using digital and classroom-based resources.</li><li>Assessed learning and gave targeted support to struggling students.</li><li>Named Best Teacher of the Academic Year, 2022.</li></ul></div></div>
+  <div class="row"><div class="lab">Mar 2020 –<br>Feb 2021</div><div><h3>Graduate Teaching Assistant, Osun State University</h3><p>Undergraduate Algebra and Calculus</p><ul><li>Prepared lectures and instructional activities.</li><li>Created and graded assessments.</li><li>Organized remedial classes for students who needed extra support.</li></ul></div></div>
+  <div class="row"><div class="lab">Oct 2018 –<br>Jan 2019</div><div><h3>Mathematics Teacher Intern, Federal Science and Technical College, Lagos</h3><p>Grade 9 mathematics</p><ul><li>Taught and assessed Grade 9 students and integrated multimedia into lessons.</li><li>Prepared students for the Cowbell Mathematics Competition.</li></ul></div></div>
+  </div></section>
+<section class="band dark"><div class="wrap"><div class="split shead"><div><p class="eb">Credentials</p><h2>Licensed and certified</h2></div><div class="aside"></div></div><div class="row"><div class="lab">2023 – present</div><div><h3>Registered Teacher</h3><p class="sub">Teachers Registration Council of Nigeria (TRCN)</p></div></div><div class="row"><div class="lab">2026</div><div><h3>Gemini Certified Educator</h3><p class="sub">Google for Education</p></div></div><div class="row"><div class="lab">2026</div><div><h3>AI Ethics Virtual Exchange</h3><p class="sub">Open Hands Initiative, New York</p></div></div></div></section>
+<section class="band"><div class="wrap"><div class="split shead"><div><p class="eb">Teaching with technology</p><h2>Paper, whiteboard and tablet</h2></div><div class="aside"></div></div><p class="big">My poster for MATHS 744, Distance Education in Mathematics and Beyond (Fall 2026), traces how writing technologies shape teaching: pen and paper, the whiteboard, and the tablet and stylus I used to teach juniors in Italy from Poland.</p><p><a class="tl" href="#design">See the poster</a></p></div></section></div>
+<div class="page" id="learning"><header class="phead "><div class="wrap split"><div><p class="eb">Learning designs</p><h1>Digital tasks and tools for teachers</h1></div><div class="aside"><p>Digital tasks, notebooks and teacher tools I have designed or helped develop for mathematics teaching and teacher learning.</p><a class="btn" href="https://olatra.vercel.app" target="_blank" rel="noopener">Open Olatra</a></div></div></header><section class="band line"><div class="wrap">
   <div class="filters" role="group" aria-label="Filter learning designs" data-scope="learning">
     <button type="button" data-f="all" aria-pressed="true">All designs</button>
     <button type="button" data-f="tasks" aria-pressed="false">Tasks and activities</button>
@@ -361,18 +188,15 @@ figcaption{font-size:15px;color:var(--muted);padding:10px 4px 2px}
   </div>
   <h3 data-k="tasks">Scene from "The Chase in the Garden"</h3>
   <figure data-k="tasks"><img src="desmos-garden-chase.jpg" alt="A dog tied by a rope to a central post chases a cat around a circular brick path in a garden" width="1100" height="825" loading="lazy"><figcaption>Illustration used in the Desmos activity. The rope's sweep and the path's length are what students connect.</figcaption></figure>
-</section>
-
-<section class="page" id="design" aria-labelledby="t-design">
-  <h2 id="t-design">Design portfolio</h2><div class="rule"></div>
-  <p class="lead">Physical learning materials I have prepared, printed and photographed, and a course poster on writing technologies in teaching.</p>
+</div></section></div>
+<div class="page" id="design"><header class="phead "><div class="wrap split"><div><p class="eb">Design portfolio</p><h1>Mathematics students can hold</h1></div><div class="aside"><p>Physical learning materials I have prepared, printed and photographed, and a course poster on writing technologies in teaching.</p></div></div></header><section class="band line"><div class="wrap">
   <div class="filters" role="group" aria-label="Filter design projects" data-scope="design">
     <button type="button" data-f="all" aria-pressed="true">All projects</button>
     <button type="button" data-f="make" aria-pressed="false">Making and 3D printing</button>
     <button type="button" data-f="poster" aria-pressed="false">Poster</button>
   </div>
   <div data-k="make">
-  <h3 style="margin-top:0">Design and making of physical manipulatives</h3>
+  <h3>Design and making of physical manipulatives</h3>
   <p>I use a Bambu Lab P1S printer workflow in Bambu Studio to prepare physical manipulatives for the classroom: pattern blocks (hexagon, trapezoid, rhombus, triangle and square) for fractions and geometry work, and a fraction cube labeled 1/3. The pattern-block shapes follow the open "Pattern Blocks - Math Education" model by Daniel on Printables; I prepared and sliced them for printing. Printed blocks let students build and compare fractions with their hands before moving to symbols.</p>
   <div class="cards">
     <figure><img src="3d-pattern-block-slicing.jpg" alt="Bambu Studio screen showing a yellow hexagon pattern block ready to slice, with PLA Basic filament and 0.20 mm layer height" width="1100" height="678" loading="lazy"><figcaption>Step 1, design and slicing: a hexagon pattern block prepared in Bambu Studio (PLA, 0.20 mm layers).</figcaption></figure>
@@ -398,77 +222,23 @@ figcaption{font-size:15px;color:var(--muted);padding:10px 4px 2px}
     <figcaption>MATHS 744: Distance Education in Mathematics and Beyond, Montclair State University, Fall 2026. The poster uses my own notes, whiteboard teaching and tablet teaching as evidence of how writing technologies change teaching and learning.</figcaption>
   </figure>
   </div>
-</section>
-
-<section class="page" id="service" aria-labelledby="t-svc">
-  <h2 id="t-svc">Service and outreach</h2><div class="rule"></div>
-  <div class="two">
-    <div>
-      <h3 style="margin-top:0">Honors and fellowships</h3>
-      <div class="entry"><div class="date">2023 – 2025</div><div><h4>Erasmus+ Scholarship</h4><div>Double master's degree program in Italy and Poland</div></div></div>
-      <div class="entry"><div class="date">2024/2025</div><div><h4>Best Graduating Student in RealMaths</h4><div>University of L'Aquila</div></div></div>
-      <div class="entry"><div class="date">2022</div><div><h4>Best Teacher of the Academic Year</h4><div>Honeyland College</div></div></div>
-      <div class="entry"><div class="date">2016 – 2019</div><div><h4>Lagos State Government Scholarship</h4><div>Undergraduate award, ranked 6th of 600 applicants</div></div></div>
-      <div class="entry"><div class="date">2016</div><div><h4>Federal Government of Nigeria Local Scholarship</h4></div></div>
-      <div class="entry"><div class="date">2015</div><div><h4>Overall Best Graduating Student</h4><div>Liberty Comprehensive College</div></div></div>
-    </div>
-    <div>
-      <h3 style="margin-top:0">Leadership, service and outreach</h3>
-      <div class="entry"><div class="date">Aug 2026 – present</div><div><h4>Global Ambassador</h4><div>International Students Orientation, Montclair State University</div></div></div>
-      <div class="entry"><div class="date">2021 – 2022</div><div><h4>General Secretary, Mathematics Club</h4><div>Honeyland College, Lagos</div></div></div>
-      <div class="entry"><div class="date">2017 – 2018</div><div><h4>Course Representative</h4><div>Mathematics Education cohort, University of Lagos</div></div></div>
-      <div class="entry"><div class="date">2023 – 2024</div><div><h4>Student Coordinator, Erasmus Student Network</h4><div>Supported 50+ first-year international students with integration and academic help</div></div></div>
-      <div class="entry"><div class="date">2023 – present</div><div><h4>Remedial Tutor</h4><div>University of L'Aquila, first-year Master's students in Mathematical Engineering</div></div></div>
-      <div class="entry"><div class="date">2020 – 2022</div><div><h4>Volunteer Tutor, Voices in STEM Nigeria</h4><div>Mentored 30+ secondary school students in mathematics and STEM projects</div></div></div>
-      <div class="entry"><div class="date">2019 – present</div><div><h4>President and Co-Founder, Return to School Initiative</h4><div>NGO promoting inclusive education; trained volunteers and coordinated community projects</div></div></div>
-      <div class="entry"><div class="date">2018 – 2019</div><div><h4>General Secretary, NULASS</h4><div>University of Lagos; organized academic and welfare programs for 200+ students</div></div></div>
-      <h3>Memberships</h3>
-      <ul class="list"><li>Registered Teacher, TRCN, 2023 to present</li><li>Member, Mathematics Association of Nigeria, 2020 to 2023</li></ul>
-    </div>
-  </div>
-</section>
-
-<section class="page" id="cv" aria-labelledby="t-cv">
-  <h2 id="t-cv">Curriculum vitae and contact</h2><div class="rule"></div>
-  <h3 style="margin-top:0">Curriculum vitae</h3>
-  <p>My CV includes my education, research, publications, presentations, professional experience and service.</p>
-  <p><a class="btn" href="Toheeb_Olatunji_CV.pdf">Download CV (PDF)</a></p>
-  <h3>Contact</h3>
-  <dl class="contact">
-    <dt>Name</dt><dd>Toheeb Olatunji</dd>
-    <dt>Department</dt><dd>Department of Mathematics</dd>
-    <dt>University</dt><dd>Montclair State University</dd>
-    <dt>Location</dt><dd>Montclair, New Jersey</dd>
-    <dt>Email</dt><dd>olatunjit2@montclair.edu</dd>
-    <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/olatunji-toheeb-ba5069150/">linkedin.com/in/olatunji-toheeb-ba5069150</a></dd>
-    <dt>GitHub</dt><dd><a href="https://github.com/ToheebOlatunji">github.com/ToheebOlatunji</a></dd>
-  </dl>
-</section>
-
+</div></section></div>
+<div class="page" id="cv"><header class="phead "><div class="wrap split"><div><p class="eb">Academic profile</p><h1>Academic experience, service and leadership</h1></div><div class="aside"><p>A view of my education, appointments, teaching, honors and service.</p><a class="btn" href="Toheeb_Olatunji_CV.pdf">Download CV (PDF)</a></div></div></header>
+<section class="band line"><div class="wrap"><div class="split shead"><div><p class="eb">Academic journey</p><h2>Education and appointments</h2></div><div class="aside"><p>Preparation in mathematics education, mathematical modeling and applied mathematics.</p></div></div><div class="edu"><div><div class="row"><div class="lab">Ph.D.</div><div><h3>Montclair State University</h3><p class="sub">United States</p><p>Mathematics Education, 2026 to present</p></div></div><div class="row"><div class="lab">M.Sc.</div><div><h3>Gdansk University of Technology</h3><p class="sub">Poland</p><p>Mathematics for Materials Design, 2024 to 2025. Erasmus joint double master's program</p></div></div><div class="row"><div class="lab">M.Sc.</div><div><h3>University of L'Aquila</h3><p class="sub">Italy</p><p>Mathematical Engineering and Modeling, 2023 to 2024. Best Graduating Student in RealMaths, 2024/2025</p></div></div><div class="row"><div class="lab">B.Sc.</div><div><h3>University of Lagos</h3><p class="sub">Nigeria</p><p>Mathematics Education, 2015 to 2020. Top 5% of the graduating cohort</p></div></div></div><aside class="panel"><p class="eb">Current academic roles</p><h3>Research Assistant</h3><p class="sub">Montclair State University</p><p>DYME-A project (NSF-funded): task design and analysis of students' multiplicative reasoning about area.</p><hr><h3>Doctoral Student</h3><p class="sub">Montclair State University</p><p>Mathematics Education, with a focus on AI-supported practice for preservice teachers.</p></aside></div></div></section>
+<section class="band tint"><div class="wrap"><div class="split shead"><div><p class="eb">Honors &amp; fellowships</p><h2>Selected recognition</h2></div><div class="aside"></div></div><div class="ngrid"><div><span class="num">01</span><h3>Erasmus+ Scholarship</h3><p>Double master's degree program in Italy and Poland<br>2023 – 2025</p></div><div><span class="num">02</span><h3>Best Graduating Student in RealMaths</h3><p>University of L'Aquila<br>2024/2025</p></div><div><span class="num">03</span><h3>Best Teacher of the Academic Year</h3><p>Honeyland College<br>2022</p></div><div><span class="num">04</span><h3>Lagos State Government Scholarship</h3><p>Undergraduate award, ranked 6th of 600 applicants<br>2016 – 2019</p></div><div><span class="num">05</span><h3>Federal Government of Nigeria Local Scholarship</h3><p>2016</p></div><div><span class="num">06</span><h3>Overall Best Graduating Student</h3><p>Liberty Comprehensive College<br>2015</p></div></div></div></section>
+<section class="band"><div class="wrap"><div class="split shead"><div><p class="eb">Professional experience</p><h2>Teaching appointments</h2></div><div class="aside"></div></div><div class="row"><div class="lab">2022 – 2023</div><div><h3>Education Officer</h3><p class="sub">Lagos State Teaching Service Commission</p></div></div><div class="row"><div class="lab">2021 – 2022</div><div><h3>Mathematics Tutor</h3><p class="sub">Honeyland College, Lagos</p></div></div><div class="row"><div class="lab">2020 – 2021</div><div><h3>Graduate Teaching Assistant</h3><p class="sub">Osun State University, Osogbo</p></div></div><div class="row"><div class="lab">2018 – 2019</div><div><h3>Mathematics Teacher Intern</h3><p class="sub">Federal Science and Technical College, Lagos</p></div></div><p><a class="tl" href="#teaching">More about my teaching</a></p></div></section>
+<section class="band dark"><div class="wrap"><div class="split shead"><div><p class="eb">Service &amp; leadership</p><h2>Supporting students and communities</h2></div><div class="aside"></div></div><div class="pair"><div><p class="eb">Campus leadership</p><h3>Student organizations</h3><ul class="lines"><li><b>Global Ambassador</b><span>International Students Orientation, Montclair State University<br>Aug 2026 – present</span></li><li><b>General Secretary, Mathematics Club</b><span>Honeyland College, Lagos<br>2021 – 2022</span></li><li><b>Course Representative</b><span>Mathematics Education cohort, University of Lagos<br>2017 – 2018</span></li><li><b>Student Coordinator, Erasmus Student Network</b><span>Supported 50+ first-year international students with integration and academic help<br>2023 – 2024</span></li><li><b>General Secretary, NULASS</b><span>University of Lagos; organized academic and welfare programs for 200+ students<br>2018 – 2019</span></li></ul></div><div><p class="eb">Outreach</p><h3>Tutoring and community work</h3><ul class="lines"><li><b>Remedial Tutor</b><span>University of L'Aquila, first-year Master's students in Mathematical Engineering<br>2023 – present</span></li><li><b>Volunteer Tutor, Voices in STEM Nigeria</b><span>Mentored 30+ secondary school students in mathematics and STEM projects<br>2020 – 2022</span></li><li><b>President and Co-Founder, Return to School Initiative</b><span>NGO promoting inclusive education; trained volunteers and coordinated community projects<br>2019 – present</span></li></ul><p class="eb" style="margin-top:34px">Memberships</p><ul class="lines"><li>Registered Teacher, TRCN, 2023 to present</li><li>Member, Mathematics Association of Nigeria, 2020 to 2023</li></ul></div></div></div></section>
+<section class="band"><div class="wrap"><div class="cols2"><div><p class="eb">Tools I work with</p><p><span class="pill">Desmos</span><span class="pill">GeoGebra</span><span class="pill">Amplify Classroom</span><span class="pill">R</span><span class="pill">Python</span><span class="pill">SPSS</span><span class="pill">SAS</span><span class="pill">MATLAB</span><span class="pill">LaTeX</span><span class="pill">NumPy</span><span class="pill">SciPy</span><span class="pill">Matplotlib</span><span class="pill">Natural language processing</span><span class="pill">Machine learning</span></p></div><div><p class="eb">Training</p><ul class="lines"><li>Responsible Conduct of Research (RCR) training, 2026</li><li>Data Analytics Bootcamp, Alex the Analyst (online course; certificate is self-verified), <a href="https://github.com/ToheebOlatunji/Data-Analytics-Bootcamp-Certification">repository</a></li><li>Python Basics, University of Michigan (Coursera), 2021</li><li>Statistics with SAS, SAS (Coursera), 2021</li><li>SQL for Data Science, University of California, Davis (Coursera), 2021</li></ul></div></div></div></section></div>
+<div class="page" id="contact"><header class="phead "><div class="wrap split"><div><p class="eb">Contact</p><h1>Let us talk about mathematics teaching</h1></div><div class="aside"><p>I am glad to hear from researchers, teachers and students.</p></div></div></header>
+<section class="band line"><div class="wrap"><div class="row"><div class="lab">Email</div><div><h3><a href="mailto:olatunjit2@montclair.edu">olatunjit2@montclair.edu</a></h3></div></div><div class="row"><div class="lab">Office</div><div><h3>Department of Mathematics</h3><p>Montclair State University, Montclair, New Jersey</p></div></div><div class="row"><div class="lab">Profiles</div><div><h3><a href="https://www.linkedin.com/in/olatunji-toheeb-ba5069150/">LinkedIn</a></h3><h3><a href="https://github.com/ToheebOlatunji">GitHub</a></h3></div></div></div></section></div>
 </main>
-</div>
-<script>
-(function(){
-  document.documentElement.classList.add('js');
-  var pages=[].slice.call(document.querySelectorAll('.page')),links=[].slice.call(document.querySelectorAll('.side nav a'));
-  function show(){
-    var id=(location.hash||'#home').slice(1);
-    if(!pages.some(function(p){return p.id===id}))id='home';
-    pages.forEach(function(p){p.classList.toggle('on',p.id===id)});
-    links.forEach(function(a){if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
-    var t=document.querySelector('#'+id+' h2');document.title=(id==='home'?'':t.textContent+' | ')+'Toheeb Olatunji';
-    window.scrollTo(0,0);
-  }
-  window.addEventListener('hashchange',show);show();
-  [].forEach.call(document.querySelectorAll('.filters'),function(bar){
-    var scope=document.getElementById(bar.getAttribute('data-scope')),btns=[].slice.call(bar.querySelectorAll('button'));
-    btns.forEach(function(b){b.addEventListener('click',function(){
-      var f=b.getAttribute('data-f');
-      btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
-      [].forEach.call(scope.querySelectorAll('[data-k]'),function(el){el.hidden=!(f==='all'||el.getAttribute('data-k')===f)});
-    })});
-  });
-})();
-</script>
+<footer><div class="wrap"><div class="foot"><div><h2>Toheeb Olatunji</h2><p>Mathematics education researcher and teacher<br>Montclair State University</p></div><div><p class="eb">Explore</p><a href="#home">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#learning">Learning designs</a><a href="#design">Portfolio</a><a href="#cv">CV &amp; Service</a><a href="#contact">Contact</a></div><div><p class="eb">Profiles</p><a href="https://www.linkedin.com/in/olatunji-toheeb-ba5069150/">LinkedIn ↗</a><a href="https://github.com/ToheebOlatunji">GitHub ↗</a><a href="mailto:olatunjit2@montclair.edu">Email ↗</a></div></div><p class="copy">© 2026 Toheeb Olatunji</p></div></footer>
+<script>(function(){var d=document,r=d.documentElement;r.classList.add('js');var alias={about:'home',presentations:'publications',service:'cv'};
+var pages=[].slice.call(d.querySelectorAll('.page')),links=[].slice.call(d.querySelectorAll('.top nav a')),nav=d.querySelector('.top nav'),mb=d.querySelector('.mb');
+function show(){var id=(location.hash||'#home').slice(1);id=alias[id]||id;if(!pages.some(function(p){return p.id===id}))id='home';
+pages.forEach(function(p){p.classList.toggle('on',p.id===id)});var n='';links.forEach(function(a){if(a.getAttribute('href')==='#'+id){a.setAttribute('aria-current','page');n=a.textContent}else a.removeAttribute('aria-current')});
+d.title=(id==='home'?'':n+' | ')+'Toheeb Olatunji';nav.classList.remove('open');mb.setAttribute('aria-expanded','false');window.scrollTo(0,0)}
+window.addEventListener('hashchange',show);show();mb.addEventListener('click',function(){mb.setAttribute('aria-expanded',String(nav.classList.toggle('open')))});
+[].forEach.call(d.querySelectorAll('.filters'),function(bar){var scope=d.getElementById(bar.getAttribute('data-scope')),b=[].slice.call(bar.querySelectorAll('button'));b.forEach(function(x){x.addEventListener('click',function(){var f=x.getAttribute('data-f');b.forEach(function(y){y.setAttribute('aria-pressed',y===x?'true':'false')});[].forEach.call(scope.querySelectorAll('[data-k]'),function(e){e.hidden=!(f==='all'||e.getAttribute('data-k')===f)})})})})})();</script>
 </body>
 </html>
